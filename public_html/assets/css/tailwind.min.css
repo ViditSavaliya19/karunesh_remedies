@@ -1,0 +1,36 @@
+/* 
+ * Temporary Tailwind CSS - Download the Compiled Version
+ * 
+ * This is a placeholder file. To get the compiled Tailwind CSS:
+ * 
+ * OPTION A: Download from CDN (Quickest)
+ * Replace the link in header.php with:
+ * <link href="https://cdn.tailwindcss.com" rel="stylesheet">
+ * 
+ * OPTION B: Build Locally
+ * 1. Install Node.js
+ * 2. In the project root, run:
+ *    npm install -D tailwindcss postcss autoprefixer
+ *    npx tailwindcss -i src/input.css -o assets/css/tailwind.min.css
+ * 
+ * OPTION C: Download Pre-built
+ * Visit https://tailwindcss.com/docs/installation and download the latest version
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* This is a minimal CSS fallback - please build Tailwind CSS for production */

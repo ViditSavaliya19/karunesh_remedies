@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utility classes */
+@layer components {
+  .btn-primary {
+    @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700 transition;
+  }
+  
+  .btn-secondary {
+    @apply bg-green-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-green-700 transition;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow hover:shadow-lg transition;
+  }
+  
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .section-heading {
+    @apply text-3xl font-bold text-slate-900 mb-6;
+  }
+  
+  .form-input {
+    @apply w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600 transition;
+  }
+}

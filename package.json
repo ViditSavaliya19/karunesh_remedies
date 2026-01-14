@@ -1,0 +1,28 @@
+{
+  "name": "karunesh-remedies-website",
+  "version": "1.0.0",
+  "description": "Modern pharmaceutical website for Karunesh Remedies - PHP + Tailwind CSS",
+  "main": "public_html/index.php",
+  "scripts": {
+    "build-css": "tailwindcss -i public_html/src/input.css -o public_html/assets/css/tailwind.min.css",
+    "watch-css": "tailwindcss -i public_html/src/input.css -o public_html/assets/css/tailwind.min.css --watch",
+    "build": "npm run build-css",
+    "dev": "npm run watch-css"
+  },
+  "keywords": [
+    "pharmaceutical",
+    "php",
+    "tailwind",
+    "website"
+  ],
+  "author": "Karunesh Remedies",
+  "license": "Proprietary",
+  "devDependencies": {
+    "tailwindcss": "^3.3.6",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,106 @@
+<?php
+/**
+ * Karunesh Remedies - Helper Functions
+ * Global utility functions for the website
+ */
+
+// Set base URL
+$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? 'https://' : 'http://';
+$base_path = dirname($_SERVER['SCRIPT_NAME']); // Get the directory path
+$base_path = ($base_path === '/' || $base_path === '\\') ? '' : $base_path;
+define('BASE_URL', $protocol . $_SERVER['HTTP_HOST'] . $base_path);
+define('ASSETS_URL', BASE_URL . '/assets');
+
+/**
+ * Safely output variables
+ */
+function esc($text) {
+    return htmlspecialchars($text, ENT_QUOTES, 'UTF-8');
+}
+
+/**
+ * Redirect function
+ */
+function redirect($path) {
+    header('Location: ' . BASE_URL . '/' . ltrim($path, '/'));
+    exit();
+}
+
+/**
+ * Get current page name
+ */
+function getCurrentPage() {
+    $page = isset($_GET['page']) ? sanitize($_GET['page']) : 'home';
+    return $page;
+}
+
+/**
+ * Sanitize input
+ */
+function sanitize($input) {
+    return trim(htmlspecialchars($input, ENT_QUOTES, 'UTF-8'));
+}
+
+/**
+ * Get page title based on current page
+ */
+function getPageTitle($page = 'home') {
+    $titles = [
+        'home' => 'Karunesh Remedies - Premium Pharmaceutical Solutions',
+        'about-us' => 'About Us - Karunesh Remedies',
+        'services' => 'Our Services - Karunesh Remedies',
+        'products' => 'Products - Karunesh Remedies',
+        'quality-control' => 'Quality Control - Karunesh Remedies',
+        'projects' => 'Projects - Karunesh Remedies',
+        'careers' => 'Careers - Karunesh Remedies',
+        'contact-us' => 'Contact Us - Karunesh Remedies',
+        'blog' => 'Blog - Karunesh Remedies',
+    ];
+    
+    return $titles[$page] ?? 'Karunesh Remedies';
+}
+
+/**
+ * Get page description
+ */
+function getPageDescription($page = 'home') {
+    $descriptions = [
+        'home' => 'Leading pharmaceutical solutions for global markets. Premium bulk drugs, APIs, and manufacturing excellence.',
+        'about-us' => 'Discover Karunesh Remedies - A trusted pharmaceutical company with years of excellence and innovation.',
+        'services' => 'Comprehensive pharmaceutical services including bulk drug production, API manufacturing, and quality assurance.',
+        'products' => 'Explore our range of pharmaceutical products including bulk drugs, APIs, and intermediates.',
+        'quality-control' => 'Our rigorous quality control standards ensure premium pharmaceutical products.',
+        'projects' => 'View our successful pharmaceutical projects and case studies.',
+        'careers' => 'Join our team of pharmaceutical professionals.',
+        'contact-us' => 'Get in touch with Karunesh Remedies for inquiries and business opportunities.',
+        'blog' => 'Latest news and insights from the pharmaceutical industry.',
+    ];
+    
+    return $descriptions[$page] ?? 'Leading pharmaceutical solutions for global markets.';
+}
+
+/**
+ * Check if page is active
+ */
+function isPageActive($page) {
+    return getCurrentPage() === $page ? 'active' : '';
+}
+
+/**
+ * CSRF Token Generation
+ */
+function generateCSRFToken() {
+    if (empty($_SESSION['csrf_token'])) {
+        $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+    }
+    return $_SESSION['csrf_token'];
+}
+
+/**
+ * Verify CSRF Token
+ */
+function verifyCSRFToken($token) {
+    return isset($_SESSION['csrf_token']) && hash_equals($_SESSION['csrf_token'], $token);
+}
+
+?>
