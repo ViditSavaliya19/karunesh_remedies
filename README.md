@@ -121,20 +121,21 @@ public_html/
 
 ## 🎨 Design System
 
-### Color Palette (Pharma Grade)
+### Color Palette (Professional API Manufacturing)
 
 | Color | HEX | Usage |
 |-------|-----|-------|
-| Primary Brand | `#0F4C5C` | Accent elements |
-| Medical Blue | `#1D4ED8` | Main buttons & links |
-| Success Green | `#10B981` | Positive actions |
+| Primary Cyan | `#1B93AA` | Main brand color, buttons & links |
+| Secondary Yellow | `#E7E640` | Accent elements, highlights |
 | Slate 900 | `#0F172A` | Headings |
 | Slate 700 | `#475569` | Body text |
 | Light Gray | `#F8FAFC` | Background |
 
 ### Typography
 
-- **Font**: Inter (via Google Fonts)
+- **Primary Font**: Inter (via Google Fonts) - Body text
+- **Heading Font**: Montserrat - Headlines and titles
+- **Accent Font**: Playfair Display - Decorative/elegant text
 - **Fallback**: system-ui, sans-serif
 - **Weights**: 300, 400, 500, 600, 700, 800
 

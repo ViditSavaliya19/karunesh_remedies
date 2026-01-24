@@ -106,7 +106,7 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-3xl font-bold mb-6">Ready for Your Next Project?</h2>
             <p class="text-lg text-blue-100 mb-8">Let us help you bring your pharmaceutical manufacturing dreams to reality.</p>
-            <a href="<?php echo BASE_URL; ?>?page=contact-us" class="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-slate-100 transition">
+            <a href="<?php echo BASE_URL; ?>/contact-us" class="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-slate-100 transition">
                 Start Your Project
             </a>
         </div>

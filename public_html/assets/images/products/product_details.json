@@ -1,0 +1,247 @@
+{
+  "active_pharmaceutical_ingredients": [
+    {
+      "name": "Cetirizine Dihydrochloride",
+      "cas_no": "83881-52-1",
+      "formula": "C21H25ClN2O3.2HCl",
+      "molecular_weight": "461.8",
+      "therapeutic_use": "Antihistamine",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "cetirizine_dihydrochloride.png",
+      "popular": true
+    },
+    {
+      "name": "Levocetirizine Hydrochloride",
+      "cas_no": "130018-77-8",
+      "formula": "C21H25ClN2O3.2HCl",
+      "molecular_weight": "461.8",
+      "therapeutic_use": "Antihistamine",
+      "standards": ["IP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Levocetirizine_Hydrochloride.png",
+      "popular": true
+    },
+    {
+      "name": "Bupropion Hydrochloride",
+      "cas_no": "31677-93-7",
+      "formula": "C13H18ClNO.HCl",
+      "molecular_weight": "276.21",
+      "therapeutic_use": "Anti-depressant",
+      "standards": ["IP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Bupropion_Hydrochloride.png",
+      "popular": true
+    },
+    {
+      "name": "Ticagrelor",
+      "cas_no": "274693-27-5",
+      "formula": "C23H28F2N6O4S",
+      "molecular_weight": "522.6",
+      "therapeutic_use": "Anti-platelet",
+      "standards": ["IP", "BP", "EP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Ticagrelor.png",
+      "popular": true
+    },
+    {
+      "name": "Chlorpheniramine Maleate",
+      "cas_no": "113-92-8",
+      "formula": "C16H19ClN2.C4H4O4",
+      "molecular_weight": "390.9",
+      "therapeutic_use": "Antihistaminic",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Chlorpheniramine_Maleate.png",
+      "popular": true
+    },
+    {
+      "name": "Doxofylline",
+      "cas_no": "69975-86-6",
+      "formula": "C11H14N4O4",
+      "molecular_weight": "266.3",
+      "therapeutic_use": "Bronchodilator",
+      "standards": ["IP", "INH"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Doxofylline.png",
+      "popular": true
+    },
+    {
+      "name": "Allopurinol",
+      "cas_no": "315-30-0",
+      "formula": "C5H4N4O",
+      "molecular_weight": "136.1",
+      "therapeutic_use": "Uricosuric agent",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Allopurinol.png",
+      "popular": true
+    },
+    {
+      "name": "Cilostazol",
+      "cas_no": "73963-72-1",
+      "formula": "C20H27N5O2",
+      "molecular_weight": "369.5",
+      "therapeutic_use": "Intermittent claudication",
+      "standards": ["IP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Cilostazol.png",
+      "popular": false
+    },
+    {
+      "name": "Clopidogrel Bisulphate",
+      "cas_no": "120202-66-6",
+      "formula": "C16H16ClNO2S.H2SO4",
+      "molecular_weight": "419.9",
+      "therapeutic_use": "Antithrombotic",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Clopidogrel_Bisulphate.png",
+      "popular": false
+    },
+    {
+      "name": "Clotrimazole",
+      "cas_no": "23593-75-1",
+      "formula": "C22H17ClN2",
+      "molecular_weight": "344.8",
+      "therapeutic_use": "Antifungal",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Clotrimazole.png",
+      "popular": false
+    },
+    {
+      "name": "Quetiapine Fumarate",
+      "cas_no": "111974-72-2",
+      "formula": "C46H54N6O8S2",
+      "molecular_weight": "883.1",
+      "therapeutic_use": "Antipsychotic",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Quetiapine_Fumarate.png",
+      "popular": false
+    },
+    {
+      "name": "Benfotiamine",
+      "cas_no": "22457-89-2",
+      "formula": "C19H23N4O6PS",
+      "molecular_weight": "466.448",
+      "therapeutic_use": "Antioxidant",
+      "standards": ["INH"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Benfotiamine.png",
+      "popular": false
+    },
+    {
+      "name": "Etoricoxib",
+      "cas_no": "202409-33-4",
+      "formula": "C18H15ClN2O2S",
+      "molecular_weight": "358.8",
+      "therapeutic_use": "Anti-inflammatory",
+      "standards": ["IP", "BP", "EP", "USP"],
+      "manufacturing_standard": "WHO-GMP Certified",
+      "appearance": "White to off-white crystalline powder",
+      "purity": "≥99% (HPLC)",
+      "image": "Etoricoxib.png",
+      "popular": false
+    }
+  ],
+  "api_intermediates": [
+    {
+      "name": "4-Chloro Benzhydryl Piperazine",
+      "cas_no": "303-26-4",
+      "formula": "C17H19ClN2",
+      "molecular_weight": "286.3",
+      "application": "Intermediate of Cetirizine Dihydrochloride",
+      "image": "4-Chloro_Benzhydryl_Piperazine.png",
+      "popular": false
+    },
+    {
+      "name": "(R)-1-[(4-chlorophenyl)phenyl methyl] Piperazine",
+      "cas_no": "300543-56-0",
+      "formula": "C17H19ClN2",
+      "molecular_weight": "286.8",
+      "application": "Intermediate of Levocetirizine Hydrochloride",
+      "image": "(R)-1-[(4-chlorophenyl)phenyl methyl]_Piperazine.png",
+      "popular": false
+    },
+    {
+      "name": "(D-(+)-Methyl-(2-thienylethamino)(2-chlorophenyl)acetate hydrochloride)",
+      "cas_no": "141109-19-5",
+      "formula": "C15H17Cl2NO2S",
+      "molecular_weight": "346.3",
+      "application": "Intermediate of Clopidogrel Bisulfate",
+      "image": "(D-(+)-Methyl-(2-thienylethamino)(2-chlorophenyl)acetate hydrochloride.png",
+      "popular": false
+    },
+    {
+      "name": "2-(Bromomethyl)-1,3-Dioxolane",
+      "cas_no": "4360-63-8",
+      "formula": "C4H7BrO2",
+      "molecular_weight": "167.002",
+      "application": "Intermediate of Doxofylline",
+      "image": "2-(Bromomethyl)-1,3-Dioxolane.jpg",
+      "popular": false
+    },
+    {
+      "name": "Ketosulfone",
+      "cas_no": "221615-75-4",
+      "formula": "C15H15NO3S",
+      "molecular_weight": "289.35",
+      "application": "Intermediate of Etoricoxib",
+      "image": "1-(6-methylpyridin-3-yl)-2-(4-(methylsulfonyl)phenyl)ethan-1-one [Ketosulfone].png",
+      "popular": false
+    },
+    {
+      "name": "2-Bromo-3’-Chloropropiophenone",
+      "cas_no": "34911-51-8",
+      "formula": "C9H8BrClO",
+      "molecular_weight": "247.51",
+      "application": "Intermediate of Bupropion Hydrochloride",
+      "image": "2-Bromo-3'-Chloropropiophenone.png",
+      "popular": false
+    },
+    {
+      "name": "4-Chloro Benzhydryl Chloride",
+      "cas_no": "134-83-8",
+      "formula": "C13H10Cl2",
+      "molecular_weight": "237.12",
+      "application": "Intermediate of Cetirizine Dihydrochloride",
+      "image": "4- Chloro Benzhydryl Chloride.png",
+      "popular": false
+    },
+    {
+      "name": "(+) Chloro phenyl glycine methyl ester tartarate salt",
+      "cas_no": "141109-14-4",
+      "formula": "C13H16ClNO8",
+      "molecular_weight": "349.721",
+      "application": "Intermediate of Clopidogrel Bisulfate",
+      "image": "(+) Chloro phenyl glycine methyl ester tartarate salt.png",
+      "popular": false
+    }
+  ]
+}

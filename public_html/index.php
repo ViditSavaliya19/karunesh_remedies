@@ -18,8 +18,10 @@ $page = getCurrentPage();
 $allowed_pages = [
     'home',
     'about-us',
+    'manufacturing',
     'services',
     'products',
+    'product',
     'quality-control',
     'projects',
     'careers',
@@ -39,7 +41,12 @@ include 'includes/header.php';
 include 'includes/nav.php';
 
 // Load page content
-$page_file = "pages/$page.php";
+// Special routing for manufacturing page (located in product-categories folder)
+if ($page === 'manufacturing') {
+    $page_file = "product-categories/manufacturing.php";
+} else {
+    $page_file = "pages/$page.php";
+}
 
 if (file_exists($page_file)) {
     include $page_file;

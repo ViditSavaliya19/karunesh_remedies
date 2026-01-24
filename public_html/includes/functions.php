@@ -27,11 +27,39 @@ function redirect($path) {
 }
 
 /**
- * Get current page name
+ * Get current page name from URL path or query parameter
  */
 function getCurrentPage() {
-    $page = isset($_GET['page']) ? sanitize($_GET['page']) : 'home';
-    return $page;
+    // Check if page is passed via query parameter (for backward compatibility)
+    if (isset($_GET['page'])) {
+        return sanitize($_GET['page']);
+    }
+    
+    // Extract page from URL path
+    $request_uri = $_SERVER['REQUEST_URI'];
+    $base_path = dirname($_SERVER['SCRIPT_NAME']);
+    $base_path = ($base_path === '/' || $base_path === '\\') ? '' : $base_path;
+    
+    // Remove base path from request URI
+    if ($base_path && strpos($request_uri, $base_path) === 0) {
+        $request_uri = substr($request_uri, strlen($base_path));
+    }
+    
+    // Remove leading slash and query string
+    $request_uri = ltrim($request_uri, '/');
+    $request_uri = strtok($request_uri, '?');
+    
+    // Remove trailing slash
+    $request_uri = rtrim($request_uri, '/');
+    
+    // Handle product page with slug
+    if (strpos($request_uri, 'product/') === 0) {
+        $_GET['slug'] = sanitize(substr($request_uri, 8)); // Get slug after 'product/'
+        return 'product';
+    }
+    
+    // Return page or home as default
+    return !empty($request_uri) ? sanitize($request_uri) : 'home';
 }
 
 /**

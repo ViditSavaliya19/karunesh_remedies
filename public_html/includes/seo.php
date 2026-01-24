@@ -6,7 +6,7 @@
 $page = getCurrentPage();
 $pageTitle = getPageTitle($page);
 $pageDescription = getPageDescription($page);
-$pageUrl = BASE_URL . '/?page=' . $page;
+$pageUrl = BASE_URL . $page;
 
 // Schema.org Organization
 $organizationSchema = [

@@ -5,7 +5,7 @@
  * Premium Design with Smooth Animations
  */
 ?>
-<main id="main-content">
+<main id="main-content" class="space-y-12 md:space-y-16 lg:space-y-20">
     <!-- Hero Section with Image Carousel & Ken Burns Effect -->
     <section class="relative w-full overflow-hidden hero-carousel" style="background: #1a1a1a;">
         <!-- Carousel Container -->
@@ -13,7 +13,7 @@
             <!-- Slide 1 -->
             <div class="carousel-slide absolute w-full h-full opacity-100 carousel-image-wrapper" 
                  data-title="Premium Pharmaceutical Solutions" 
-                 data-description="Leading manufacturer of bulk drugs, APIs, and pharmaceutical intermediates with 25+ years of excellence">
+                 data-description="Leading manufacturer of bulk drugs, APIs, and pharmaceutical intermediates with 17+ years of excellence">
                 <img src="<?php echo ASSETS_URL; ?>/images/hero1.jpg" alt="Pharmaceutical Excellence" class="w-full h-full object-cover ken-burns-image">
                 <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
             </div>
@@ -47,27 +47,27 @@
                 <div class="max-w-7xl mx-auto w-full">
                     <div class="max-w-3xl">
                         <div class="hero-content-animate">
-                            <span class="inline-block bg-white/10 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-sm font-semibold mb-6 border border-white/20 animate-fadeInUp" style="animation-delay: 0.2s;">
-                                <span class="inline-block w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                            <span class="inline-block bg-[#1B93AA]/20 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-sm font-semibold mb-6 border border-[#E7E640]/40 animate-fadeInUp" style="animation-delay: 0.2s;">
+                                <span class="inline-block w-2 h-2 bg-[#E7E640] rounded-full mr-2 animate-pulse"></span>
                                 WHO-GMP & ISO Certified Manufacturer
                             </span>
                         </div>
-                        <h1 id="carousel-title" class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight text-white animate-fadeInUp" style="animation-delay: 0.4s;">
+                        <h1 id="carousel-title" class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-white animate-fadeInUp" style="animation-delay: 0.4s;">
                             <span class="block">Premium</span>
-                            <span class="block gradient-text bg-gradient-to-r from-cyan-300 via-brand-primary to-blue-300 bg-clip-text text-transparent">Pharmaceutical</span>
+                            <span class="block gradient-text bg-gradient-to-r from-[#E7E640] via-white to-[#E7E640] bg-clip-text text-transparent">Pharmaceutical</span>
                             <span class="block">Solutions</span>
                         </h1>
                         <p id="carousel-description" class="text-lg sm:text-xl md:text-2xl text-white/90 mb-8 font-light leading-relaxed max-w-2xl animate-fadeInUp" style="animation-delay: 0.6s;">
-                            Leading manufacturer of bulk drugs, APIs, and pharmaceutical intermediates with 25+ years of excellence
+                            Leading manufacturer of bulk drugs, APIs, and pharmaceutical intermediates with 17+ years of excellence
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 animate-fadeInUp" style="animation-delay: 0.8s;">
-                            <a href="<?php echo BASE_URL; ?>?page=contact-us" class="btn-premium group bg-brand-primary text-white px-8 py-4 rounded-xl font-bold inline-flex items-center justify-center gap-2 text-lg shadow-2xl shadow-brand-primary/30">
+                            <a href="<?php echo BASE_URL; ?>/contact-us" class="btn-premium group bg-brand-primary text-white px-8 py-4 rounded-xl font-bold inline-flex items-center justify-center gap-2 text-lg shadow-2xl shadow-brand-primary/30">
                                 Get Free Quote
                                 <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo BASE_URL; ?>?page=products" class="btn-premium group border-2 border-white/30 text-white px-8 py-4 rounded-xl font-bold backdrop-blur-sm bg-white/5 inline-flex items-center justify-center gap-2 text-lg hover:bg-white hover:text-slate-900">
+                            <a href="<?php echo BASE_URL; ?>/products" class="btn-premium group border-2 border-white/30 text-white px-8 py-4 rounded-xl font-bold backdrop-blur-sm bg-white/5 inline-flex items-center justify-center gap-2 text-lg hover:bg-white hover:text-slate-900">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
@@ -109,8 +109,62 @@
         </div>
     </section>
 
+    <!-- About Karunesh Section - DK Style with README Colors -->
+    <section class="relative overflow-hidden">
+        <!-- Section with Light Background and Description -->
+        <div class="bg-[#F8FAFC] py-12 md:py-14 relative">
+            <!-- Decorative Hexagon Pattern -->
+            <div class="absolute right-0 top-0 w-1/3 h-full opacity-5 pointer-events-none overflow-hidden">
+                <svg viewBox="0 0 200 200" class="w-full h-full" preserveAspectRatio="xMaxYMid slice">
+                    <pattern id="hexPattern" x="0" y="0" width="50" height="43.3" patternUnits="userSpaceOnUse">
+                        <polygon points="25,0 50,14.4 50,43.3 25,57.7 0,43.3 0,14.4" fill="none" stroke="#1B93AA" stroke-width="1"/>
+                    </pattern>
+                    <rect width="100%" height="100%" fill="url(#hexPattern)"/>
+                </svg>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                    <!-- Left Side - Description -->
+                    <div data-aos="fade-right">
+                        <div class="mb-6">
+                            <h3 class="text-[#E7E640] text-base md:text-lg font-semibold mb-2">Profound Vision</h3>
+                            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-[#0F172A]">PAR EXCELLENCE</h2>
+                        </div>
+                        
+                        <p class="text-[#475569] text-base md:text-lg leading-relaxed mb-6">
+                            Established in 2007, Karunesh Remedies is in its 2nd decade of consistent growth, evolving from an enterprise to an organization built on <span class="text-[#1B93AA] font-semibold">Precision, Purpose and Progress</span>, with a long-term vision for continuous and sustainable performance excellence.
+                        </p>
+                        <p class="text-[#0F172A] font-medium text-base md:text-lg mb-8">
+                            Globally recognized manufacturer for Active Pharmaceutical Ingredients (APIs), and API Intermediates.
+                        </p>
+                        
+                        <a href="<?php echo BASE_URL; ?>/about-us" class="inline-flex items-center gap-3 bg-[#1B93AA] hover:bg-[#147a8a] text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 group shadow-lg shadow-[#1B93AA]/30">
+                            Get to Know us
+                            <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                    <!-- Right Side - Company Image -->
+                    <div data-aos="fade-left" class="relative order-first lg:order-last">
+                        <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                            <img src="<?php echo ASSETS_URL; ?>/images/company_image.jpg" alt="Karunesh Remedies Facility" class="w-full h-auto object-cover">
+                            <!-- Overlay gradient -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#1B93AA]/20 to-transparent"></div>
+                        </div>
+                        <!-- Decorative elements -->
+                        <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-[#1B93AA] rounded-lg -z-10"></div>
+                        <div class="absolute -top-4 -right-4 w-16 h-16 border-4 border-[#E7E640] rounded-lg -z-10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Laboratory / About Section - Like Reference Design -->
-    <section class="py-20 bg-white overflow-hidden relative">
+    <section class="py-12 md:py-14 bg-white overflow-hidden relative">
         <!-- Background Decorative Elements -->
         <div class="absolute top-20 right-0 w-96 h-96 opacity-5">
             <img src="<?php echo ASSETS_URL; ?>/images/hero2.png" alt="" class="w-full h-full object-cover">
@@ -128,7 +182,7 @@
                     </div>
                     <div class="absolute top-1/4 right-10 w-24 h-28 z-0">
                         <svg viewBox="0 0 100 115" class="w-full h-full">
-                            <polygon points="50 0, 100 28.75, 100 86.25, 50 115, 0 86.25, 0 28.75" fill="none" stroke="#10B981" stroke-width="2" opacity="0.6"/>
+                            <polygon points="50 0, 100 28.75, 100 86.25, 50 115, 0 86.25, 0 28.75" fill="none" stroke="#E7E640" stroke-width="2" opacity="0.6"/>
                         </svg>
                     </div>
                     
@@ -148,9 +202,9 @@
                 
                 <!-- Right Side - Content -->
                 <div data-aos="fade-left">
-                    <span class="inline-block bg-brand-light text-brand-primary px-5 py-2 rounded-full text-sm font-semibold mb-6 uppercase tracking-wider">Laboratory</span>
+                    <span class="inline-block bg-[#1B93AA]/10 text-[#1B93AA] px-5 py-2 rounded-full text-sm font-semibold mb-6 uppercase tracking-wider border border-[#1B93AA]/20">Laboratory</span>
                     
-                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-6 leading-tight">
                         We Provide Reliable & High-Quality Service
                     </h2>
                     
@@ -187,7 +241,7 @@
                         </li>
                     </ul>
                     
-                    <a href="<?php echo BASE_URL; ?>?page=about-us" class="btn-premium inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold shadow-lg transition-all duration-300">
+                    <a href="<?php echo BASE_URL; ?>/about-us" class="btn-premium inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold shadow-lg transition-all duration-300">
                         Know More
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -199,7 +253,7 @@
     </section>
 
     <!-- Stats Section with Counter Animation -->
-    <section class="py-20 bg-brand-primary relative overflow-hidden">
+    <section class="py-12 md:py-14 bg-brand-primary relative overflow-hidden">
         <!-- Background Decorative Shapes -->
         <div class="absolute inset-0">
             <!-- Top left blob -->
@@ -275,15 +329,15 @@
         </div>
     </section>
 
-    <!-- Premium Hot Products Section -->
-    <section class="py-20 bg-gradient-to-b from-white via-slate-50 to-white overflow-hidden" itemscope itemtype="https://schema.org/ItemList">
+    <!-- Core Products Section - DK Style -->
+    <section class="py-12 md:py-14 bg-[#F8FAFC] overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Section Header -->
             <div class="text-center mb-12" data-aos="fade-up">
-                <span class="inline-block bg-gradient-to-r from-brand-primary to-cyan-500 text-white px-6 py-2 rounded-full text-sm font-bold mb-4 uppercase tracking-wider shadow-lg">
+                <span class="inline-block bg-[#1B93AA]/10 text-[#1B93AA] px-5 py-2 rounded-full text-sm font-semibold mb-4 uppercase tracking-wider border border-[#1B93AA]/20">
                     Our Products
                 </span>
-                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4" itemprop="name">
+                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-4">
                     Premium <span class="text-brand-primary">API Products</span>
                 </h2>
                 <p class="text-lg text-slate-600 max-w-2xl mx-auto">
@@ -291,82 +345,62 @@
                 </p>
             </div>
             
-            <!-- Products Grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" data-aos="fade-up" data-aos-delay="100">
-                <?php 
-                $products = [
-                    ['name' => 'Cetirizine Dihydrochloride', 'category' => 'Antihistamine'],
-                    ['name' => 'Levocetirizine Hydrochloride', 'category' => 'Antihistamine'],
-                    ['name' => 'Bupropion Hydrochloride', 'category' => 'Antidepressant'],
-                    ['name' => 'Ticagrelor', 'category' => 'Antiplatelet'],
-                    ['name' => 'Chlorpheniramine Maleate', 'category' => 'Antihistamine'],
-                    ['name' => 'Doxofylline', 'category' => 'Bronchodilator'],
-                    ['name' => 'Etoricoxib', 'category' => 'NSAID'],
-                    ['name' => 'Benfotiamine', 'category' => 'Vitamin Derivative'],
-                    ['name' => 'Cilostazol', 'category' => 'Antiplatelet'],
-                    ['name' => 'Clopidogrel Bisulphate', 'category' => 'Antiplatelet'],
-                    ['name' => 'Clotrimazole', 'category' => 'Antifungal'],
-                    ['name' => 'Quetiapine Fumarate', 'category' => 'Antipsychotic']
-                ];
-                
-                foreach($products as $index => $product): 
-                ?>
-                <a href="<?php echo BASE_URL; ?>?page=products" 
-                   class="group relative bg-white rounded-xl p-6 shadow-md hover:shadow-2xl transition-all duration-500 border border-slate-100 hover:border-brand-primary/30 card-lift overflow-hidden"
-                   itemprop="itemListElement" itemscope itemtype="https://schema.org/Product"
-                   data-aos="fade-up" data-aos-delay="<?php echo 100 + ($index * 50); ?>">
-                    
-                    <!-- Decorative Background -->
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-brand-primary/5 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    
-                    <!-- Icon -->
-                    <div class="flex items-start gap-4 relative z-10">
-                        <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-brand-light to-brand-primary/20 rounded-xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
-                            <svg class="w-6 h-6 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
-                            </svg>
-                        </div>
-                        
-                        <div class="flex-1">
-                            <h3 class="font-bold text-slate-900 mb-2 group-hover:text-brand-primary transition-colors leading-tight" itemprop="name">
-                                <?php echo $product['name']; ?>
-                            </h3>
-                            <span class="inline-block bg-slate-100 group-hover:bg-brand-light text-slate-600 group-hover:text-brand-primary text-xs px-3 py-1 rounded-full font-medium transition-colors">
-                                <?php echo $product['category']; ?>
-                            </span>
-                        </div>
+            <!-- Products Grid - Two Cards -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Product Card 1: Active Pharmaceutical Ingredients (APIs) -->
+                <a href="<?php echo BASE_URL; ?>/products" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer block" data-aos="fade-right">
+                    <!-- Image -->
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="<?php echo ASSETS_URL; ?>/images/services/01.jpg" alt="Active Pharmaceutical Ingredients" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1B93AA]/60 to-transparent"></div>
                     </div>
-                    
-                    <!-- Arrow Icon -->
-                    <div class="mt-4 flex items-center gap-2 text-brand-primary opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-0 group-hover:translate-x-2">
-                        <span class="text-sm font-semibold">View Details</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                        </svg>
+                    <!-- Content -->
+                    <div class="p-8">
+                        <h3 class="text-xl md:text-2xl font-bold text-[#0F172A] mb-4 group-hover:text-[#1B93AA] transition-colors">Active Pharmaceutical Ingredients (APIs)</h3>
+                        <p class="text-[#475569] leading-relaxed mb-6">
+                            High-quality APIs manufactured under strict WHO-GMP and ISO certified processes. Our state-of-the-art facilities ensure consistent quality and purity for critical pharmaceutical applications across global markets.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-[#1B93AA] font-semibold group-hover:text-[#E7E640] transition-colors">
+                            Explore Our Products
+                            <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </span>
                     </div>
                 </a>
-                <?php endforeach; ?>
-            </div>
-            
-            <!-- View All Button -->
-            <div class="text-center mt-12" data-aos="fade-up" data-aos-delay="200">
-                <a href="<?php echo BASE_URL; ?>?page=products" class="btn-premium inline-flex items-center gap-3 bg-gradient-to-r from-brand-primary to-cyan-600 text-white px-10 py-4 rounded-xl font-bold shadow-xl hover:shadow-2xl transition-all duration-300 group">
-                    View All Products
-                    <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                    </svg>
+                
+                <!-- Product Card 2: API Intermediates -->
+                <a href="<?php echo BASE_URL; ?>/products" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer block" data-aos="fade-left">
+                    <!-- Image -->
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="<?php echo ASSETS_URL; ?>/images/services/02.jpg" alt="API Intermediates" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1B93AA]/60 to-transparent"></div>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-8">
+                        <h3 class="text-xl md:text-2xl font-bold text-[#0F172A] mb-4 group-hover:text-[#1B93AA] transition-colors">API Intermediates</h3>
+                        <p class="text-[#475569] leading-relaxed mb-6">
+                            API Intermediates designed for pharmaceutical synthesis and research applications. Our portfolio includes complex organic molecules with precise specifications, supporting innovation in drug development and manufacturing processes worldwide.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-[#1B93AA] font-semibold group-hover:text-[#E7E640] transition-colors">
+                            Explore Our Products
+                            <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </span>
+                    </div>
                 </a>
             </div>
         </div>
     </section>
 
     <!-- Core Values Section -->
-    <section class="py-24 bg-white overflow-hidden">
+    <section class="py-12 md:py-14 bg-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
-                <span class="inline-block bg-brand-light text-brand-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">Why Us</span>
-                <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-4">Why Choose Karunesh Remedies?</h2>
-                <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto">Performance excellence driven by consistency, credibility, and continuous growth</p>
+                <span class="inline-block bg-[#1B93AA]/10 text-[#1B93AA] px-5 py-2 rounded-full text-sm font-semibold mb-4 uppercase tracking-wider border border-[#1B93AA]/20">Why Us</span>
+                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-4">Why Choose Karunesh Remedies?</h2>
+                <p class="text-base md:text-lg text-slate-600 max-w-2xl mx-auto">Performance excellence driven by consistency, credibility, and continuous growth</p>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -440,12 +474,12 @@
     </section>
 
     <!-- Manufacturing Excellence -->
-    <section class="py-24 bg-white overflow-hidden">
+    <section class="py-12 md:py-14 bg-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div data-aos="fade-right">
-                    <span class="inline-block bg-brand-light text-brand-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">Manufacturing</span>
-                    <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-6">Manufacturing Excellence</h2>
+                    <span class="inline-block bg-[#1B93AA]/10 text-[#1B93AA] px-5 py-2 rounded-full text-sm font-semibold mb-4 uppercase tracking-wider border border-[#1B93AA]/20">Manufacturing</span>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-6">Manufacturing Excellence</h2>
                     <p class="text-lg text-slate-600 mb-8 leading-relaxed">
                         Our state-of-the-art manufacturing facilities are equipped with the latest technology and staffed by experienced pharmaceutical professionals committed to delivering consistent quality.
                     </p>
@@ -495,7 +529,7 @@
                             </div>
                         </li>
                     </ul>
-                    <a href="<?php echo BASE_URL; ?>?page=services" class="btn-premium inline-flex items-center gap-2 mt-10 bg-brand-primary text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-brand-primary/30">
+                    <a href="<?php echo BASE_URL; ?>/services" class="btn-premium inline-flex items-center gap-2 mt-10 bg-brand-primary text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-brand-primary/30">
                         Explore Our Services
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -561,41 +595,6 @@
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="relative py-24 bg-gradient-to-br from-slate-900 via-slate-800 to-brand-primary overflow-hidden">
-        <!-- Background Effects -->
-        <div class="absolute inset-0">
-            <div class="absolute top-0 left-1/4 w-96 h-96 bg-brand-primary/30 rounded-full blur-3xl"></div>
-            <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl"></div>
-        </div>
-        
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-            <div data-aos="fade-up">
-                <span class="inline-block bg-white/10 backdrop-blur-md text-white px-4 py-2 rounded-full text-sm font-semibold mb-6 border border-white/20">
-                    Partner With Us
-                </span>
-                <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Ready to Partner With Karunesh Remedies?</h2>
-                <p class="text-xl text-white/80 mb-10 leading-relaxed max-w-2xl mx-auto">
-                    Get a custom quote for your pharmaceutical needs. Our expert team is ready to support your requirements and deliver excellence.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="<?php echo BASE_URL; ?>?page=contact-us" class="btn-premium group inline-flex items-center justify-center gap-2 bg-white text-slate-900 px-8 py-4 rounded-xl font-bold shadow-2xl hover:bg-brand-light">
-                        Contact Our Team
-                        <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
-                    </a>
-                    <a href="mailto:sales@karuneshremedies.com" class="btn-premium inline-flex items-center justify-center gap-2 border-2 border-white/30 text-white px-8 py-4 rounded-xl font-bold backdrop-blur-sm bg-white/5 hover:bg-white hover:text-slate-900">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                        </svg>
-                        Email Us
-                    </a>
                 </div>
             </div>
         </div>

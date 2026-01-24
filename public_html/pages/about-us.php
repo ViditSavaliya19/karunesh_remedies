@@ -9,10 +9,10 @@
     <section class="relative bg-gradient-to-r from-brand-primary to-brand-dark text-white py-20 overflow-hidden">
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo ASSETS_URL; ?>/images/page_title_bg.jpg" alt="" class="w-full h-full object-cover">
+            <img src="<?php echo ASSETS_URL; ?>/images/company_image.jpg" alt="" class="w-full h-full object-cover">
         </div>
         <!-- Gradient Overlay -->
-        <div class="absolute inset-0 bg-gradient-to-r from-cyan-600/90 to-cyan-700/85 z-10"></div>
+        <div class="absolute inset-0 z-10" style="background: linear-gradient(135deg, rgba(132, 204, 22, 0.75) 0%, rgba(34, 197, 94, 0.75) 25%, rgba(20, 184, 166, 0.8) 50%, rgba(6, 182, 212, 0.85) 75%, rgba(15, 118, 110, 0.9) 100%);"></div>
         
         <!-- Content -->
         <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -21,208 +21,294 @@
         </div>
     </section>
     
-    <!-- Company Story -->
+    <!-- About Company - Main Content -->
     <section class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-                <div>
-                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Our Story</h2>
-                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
-                        Karunesh Remedies is a leading pharmaceutical manufacturing company with a legacy of excellence spanning over 25 years. We have evolved from an enterprise into an organization built on core values of consistency, credibility, and continuous growth.
-                    </p>
-                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
-                        With state-of-the-art facilities and a dedicated team of pharmaceutical professionals, we manufacture premium Active Pharmaceutical Ingredients (APIs), bulk drugs, and specialty fine chemicals that meet international quality standards.
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed">
-                        Our products are trusted by pharmaceutical companies across 50+ countries for their consistency, purity, and reliability in critical pharmaceutical applications.
-                    </p>
-                </div>
-                <div class="bg-gradient-to-br from-brand-primary to-brand-dark rounded-lg p-1">
-                    <div class="bg-white rounded-lg overflow-hidden">
-                        <img src="<?php echo ASSETS_URL; ?>/images/company_image.jpg" alt="Karunesh Remedies Facility" class="w-full h-full object-cover min-h-96">
-                    </div>
-                </div>
+            <!-- Heading -->
+            <h2 class="text-4xl font-bold text-slate-900 mb-6 text-center">We Provide Reliable & High-Quality Service</h2>
+            
+            <!-- Introduction -->
+            <div class="mb-4">
+                <p class="text-slate-700 text-lg leading-relaxed mb-0">
+                    Karunesh Remedies is WHO and cGMP certified Active Pharmaceutical Ingredients (APIs) and Pharmaceutical Intermediates Manufacturing and Exporting Unit, established in 2007 by Mr. Pankaj Mangroliya, Located at GIDC Panoli, Ankleshwar (The Chemical Hub of India) of Gujarat, INDIA.
+                </p>
             </div>
-        </div>
-    </section>
-
-    <!-- Performance Excellence Stats -->
-    <section class="py-20 bg-slate-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center mb-16">Numbers That Define Us</h2>
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div class="bg-slate-800 rounded-lg p-8 text-center hover:bg-slate-700 transition">
-                    <div class="text-5xl font-bold text-brand-primary mb-3">25+</div>
-                    <p class="text-slate-300 font-semibold">Years of Excellence</p>
-                    <p class="text-slate-400 text-sm mt-2">Consistent growth and performance</p>
-                </div>
-                <div class="bg-slate-800 rounded-lg p-8 text-center hover:bg-slate-700 transition">
-                    <div class="text-5xl font-bold text-brand-primary mb-3">50+</div>
-                    <p class="text-slate-300 font-semibold">Countries Served</p>
-                    <p class="text-slate-400 text-sm mt-2">Global presence and reach</p>
-                </div>
-                <div class="bg-slate-800 rounded-lg p-8 text-center hover:bg-slate-700 transition">
-                    <div class="text-5xl font-bold text-brand-primary mb-3">500+</div>
-                    <p class="text-slate-300 font-semibold">Active Clients</p>
-                    <p class="text-slate-400 text-sm mt-2">Trusted partnerships worldwide</p>
-                </div>
-                <div class="bg-slate-800 rounded-lg p-8 text-center hover:bg-slate-700 transition">
-                    <div class="text-5xl font-bold text-brand-primary mb-3">100%</div>
-                    <p class="text-slate-300 font-semibold">Compliance</p>
-                    <p class="text-slate-400 text-sm mt-2">ISO & GMP Certified</p>
+            
+            <!-- Expertise Paragraph -->
+            <div class="mb-4">
+                <p class="text-slate-700 text-lg leading-relaxed mb-0">
+                    Karunesh Remedies continuously engaged in the developing Advanced APIs through R&D using innovative technologies, taking full advantage of our core competencies, equipment and facilities. Our innovative team of experts has a proven track record in: process development, process optimization and scale-up in a timely manner by knowledge of their superior chemistry and problem-solving skills coupled with our many years of experience, which help us in rendering value in terms of cost, speed and quality and we do so adhering to the highest standards of ethics and integrity.
+                </p>
+            </div>
+            
+            <!-- Team & Services -->
+            <div class="mb-4">
+                <p class="text-slate-700 text-lg leading-relaxed mb-0">
+                    We also work with an efficient and professional team, which is market savvy and capable of adapting to the demands of the business. We concentrate on your requirements and entrust all your outsourcing hassles to our experienced hands for supplying High Quality APIs at Competitive Prices Complying with Stringent Regulatory Requirements.
+                </p>
+            </div>
+            
+            <!-- Services List -->
+            <div>
+                <h3 class="text-2xl font-bold text-slate-900 mb-8">We are undertaking following services:</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">API Manufacturing</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Impurity Synthesis</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Contract Manufacturing</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Custom synthesis and process development in lab to establish proof of concept</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Scale up studies for any given process</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Process Optimization</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Regulatory documentation, including DMFs (CTD format)</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                            <span class="text-white text-sm">✓</span>
+                        </span>
+                        <span class="text-slate-700 text-lg">Scale up production from a few kgs to tons</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
     
-    <!-- Mission & Vision -->
-    <section class="py-20 bg-slate-50">
+    <!-- Founder & Vision Mission Section -->
+    <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center mb-16">Our Purpose</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <!-- Mission -->
-                <div class="bg-white p-12 rounded-lg shadow-lg hover:shadow-xl transition border-l-4 border-brand-primary">
-                    <h3 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-                        <span class="text-3xl">🎯</span> Our Mission
-                    </h3>
-                    <p class="text-slate-600 text-lg leading-relaxed mb-4">
-                        Create value by practicing innovative technology and manufacturing practices.
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed mb-4">
-                        Enduring strategic partnerships worldwide and facilitate global pharmaceutical demand through consistent quality.
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed">
-                        Maintain highest standards of quality manufacturing practices & strict regulatory compliance while conserving the environment.
-                    </p>
-                </div>
-                
-                <!-- Vision -->
-                <div class="bg-white p-12 rounded-lg shadow-lg hover:shadow-xl transition border-l-4 border-brand-primary">
-                    <h3 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-                        <span class="text-3xl">🌱</span> Our Vision
-                    </h3>
-                    <p class="text-slate-600 text-lg leading-relaxed mb-4">
-                        Achieve a sustainable future by harnessing AI-driven innovation and adhering to eco-friendly practices.
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed mb-4">
-                        Minimize our carbon footprint and foster a greener tomorrow for future generations.
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed">
-                        Be a globally recognized pharmaceutical manufacturer known for innovation, quality, and customer-centric solutions.
-                    </p>
-                </div>
+            <!-- Section Title -->
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4">Leadership & Vision</h2>
+                <p class="text-slate-600 text-lg max-w-2xl mx-auto">Driven by Visionary Leadership and Commitment to Excellence</p>
             </div>
-        </div>
-    </section>
-
-    <!-- Core Values -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-slate-900 mb-4 text-center">Core Values</h2>
-            <p class="text-slate-600 text-center text-lg mb-16 max-w-3xl mx-auto">Performance Excellence driven by Consistency, Credibility, and Continuity</p>
             
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Value 1 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        ✓
+            <!-- Founder Section -->
+            <div class="mb-20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Founder Image -->
+                    <div class="flex justify-center">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-r from-brand-primary to-brand-primary rounded-lg transform rotate-3 blur-sm opacity-75"></div>
+                            <div class="relative bg-white rounded-lg p-2 overflow-hidden shadow-2xl">
+                                <img src="<?php echo ASSETS_URL; ?>/images/founder.jpg" alt="Founder" class="w-full h-auto object-cover rounded-md max-w-sm">
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Consistency</h3>
-                    <p class="text-slate-600 leading-relaxed">Unwavering commitment to delivering consistent quality and performance in every product and interaction.</p>
-                </div>
-                
-                <!-- Value 2 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        🤝
+                    
+                    <!-- Founder Info -->
+                    <div>
+                        <h3 class="text-4xl font-bold text-slate-900 mb-2">Our Founder</h3>
+                        <p class="text-brand-primary text-xl font-semibold mb-6">Mr. Pankaj Mangroliya</p>
+                        <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                            Karunesh Remedies, established in 2007, is led by its Founder and Owner Mr. Pankaj Mangroliya. With strong industry experience, he has guided the company to become a trusted manufacturer of Active Pharmaceutical Ingredients (APIs) and pharmaceutical intermediates, with a focus on quality, compliance, and customer satisfaction.
+                        </p>
+                        <div class="flex gap-4">
+                            <div class="border-l-4 border-brand-primary pl-4">
+                                <p class="text-slate-600 font-semibold">Established</p>
+                                <p class="text-2xl font-bold text-slate-900">2007</p>
+                            </div>
+                            <div class="border-l-4 border-brand-primary pl-4">
+                                <p class="text-slate-600 font-semibold">Countries</p>
+                                <p class="text-2xl font-bold text-slate-900">50+</p>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Credibility</h3>
-                    <p class="text-slate-600 leading-relaxed">Building trust through honest dealings, transparency, and reliability in all business relationships.</p>
-                </div>
-                
-                <!-- Value 3 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        📈
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Continuity</h3>
-                    <p class="text-slate-600 leading-relaxed">Sustained growth through continuous innovation, improvement, and strategic market expansion.</p>
-                </div>
-
-                <!-- Value 4 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        💡
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Innovation</h3>
-                    <p class="text-slate-600 leading-relaxed">Continuous research and development to deliver cutting-edge pharmaceutical solutions.</p>
-                </div>
-
-                <!-- Value 5 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        🌍
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Responsibility</h3>
-                    <p class="text-slate-600 leading-relaxed">Environmental sustainability and social responsibility in all operational practices.</p>
-                </div>
-
-                <!-- Value 6 -->
-                <div class="bg-slate-50 p-10 rounded-lg hover:shadow-lg transition text-center">
-                    <div class="w-16 h-16 bg-brand-primary rounded-lg mx-auto mb-6 flex items-center justify-center text-white text-3xl">
-                        🏆
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Excellence</h3>
-                    <p class="text-slate-600 leading-relaxed">Commitment to the highest standards in manufacturing, quality, and customer service.</p>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Leadership Section -->
-    <section class="py-20 bg-slate-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-slate-900 mb-4 text-center">Leadership & Expertise</h2>
-            <p class="text-slate-600 text-center text-lg mb-16 max-w-3xl mx-auto">Visionary leadership driving innovation and sustainable growth</p>
             
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <!-- Leader 1 -->
-                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition">
-                    <div class="mb-6">
-                        <div class="w-24 h-24 bg-slate-300 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">👨</div>
+            <!-- Mission & Vision Cards - Unique Design -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-20">
+                <!-- Mission Card -->
+                <div class="relative overflow-hidden rounded-lg">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-primary via-teal-500 to-cyan-600 opacity-90"></div>
+                    <div class="relative p-12 text-white min-h-96 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-block bg-white/20 backdrop-blur-sm rounded-full p-4 mb-6">
+                                <span class="text-4xl">🎯</span>
+                            </div>
+                            <h3 class="text-4xl font-bold mb-6">Our Mission</h3>
+                            <div class="space-y-4">
+                                <p class="text-lg leading-relaxed font-light">
+                                    To manufacture high-quality, regulatory-compliant APIs through advanced chemistry and robust quality systems.
+                                </p>
+                                <p class="text-lg leading-relaxed font-light">
+                                    To ensure consistent, reliable supply and long-term partnerships for global pharmaceutical customers.
+                                </p>
+                                <p class="text-lg leading-relaxed font-light">
+                                    To operate responsibly by reducing pharmaceutical waste, promoting recycling, lowering carbon footprint, and adopting eco-friendly manufacturing practices, while maintaining the highest standards of safety and compliance.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="pt-6 border-t border-white/20">
+                            <p class="text-sm font-semibold text-white/80">Excellence in Every Step</p>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 text-center mb-2">Founder & Visionary</h3>
-                    <p class="text-brand-primary text-center font-semibold mb-4">Established in 1980</p>
-                    <p class="text-slate-600 text-center leading-relaxed">
-                        With visionary leadership and determination, established the company as a trusted name in pharmaceutical manufacturing, known for regulatory compliance and global partnerships.
-                    </p>
                 </div>
-
-                <!-- Leader 2 -->
-                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition">
-                    <div class="mb-6">
-                        <div class="w-24 h-24 bg-slate-300 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">👨</div>
+                
+                <!-- Vision Card -->
+                <div class="relative overflow-hidden rounded-lg">
+                    <div class="absolute inset-0 bg-gradient-to-br from-slate-800 via-slate-700 to-slate-900 opacity-95"></div>
+                    <div class="relative p-12 text-white min-h-96 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-block bg-white/20 backdrop-blur-sm rounded-full p-4 mb-6">
+                                <span class="text-4xl">🌟</span>
+                            </div>
+                            <h3 class="text-4xl font-bold mb-6">Our Vision</h3>
+                            <div class="space-y-4">
+                                <p class="text-lg leading-relaxed font-light">
+                                    To be a globally trusted API partner, delivering scientific excellence and regulatory compliance while reducing our carbon footprint and promoting eco-friendly, sustainable pharmaceutical manufacturing.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="pt-6 border-t border-white/20">
+                            <p class="text-sm font-semibold text-white/80">Future Ready Leadership</p>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 text-center mb-2">Next Generation Leader</h3>
-                    <p class="text-brand-primary text-center font-semibold mb-4">Leading Innovation Forward</p>
-                    <p class="text-slate-600 text-center leading-relaxed">
-                        Carrying the legacy forward with focus on innovation, technology adoption, sustainability, and global expansion while strengthening core values of consistency and credibility.
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Performance Excellence Stats -->
+    <section class="py-20 bg-white text-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16">Numbers That Define Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-slate-100 rounded-lg p-8 text-center hover:bg-slate-200 transition">
+                    <div class="text-5xl font-bold text-brand-primary mb-3">17+</div>
+                    <p class="text-slate-900 font-semibold">Years of Excellence</p>
+                    <p class="text-slate-600 text-sm mt-2">Consistent growth and performance</p>
+                </div>
+                <div class="bg-slate-100 rounded-lg p-8 text-center hover:bg-slate-200 transition">
+                    <div class="text-5xl font-bold text-brand-primary mb-3">50+</div>
+                    <p class="text-slate-900 font-semibold">Countries Served</p>
+                    <p class="text-slate-600 text-sm mt-2">Global presence and reach</p>
+                </div>
+                <div class="bg-slate-100 rounded-lg p-8 text-center hover:bg-slate-200 transition">
+                    <div class="text-5xl font-bold text-brand-primary mb-3">500+</div>
+                    <p class="text-slate-900 font-semibold">Active Clients</p>
+                    <p class="text-slate-600 text-sm mt-2">Trusted partnerships worldwide</p>
+                </div>
+                <div class="bg-slate-100 rounded-lg p-8 text-center hover:bg-slate-200 transition">
+                    <div class="text-5xl font-bold text-brand-primary mb-3">100%</div>
+                    <p class="text-slate-900 font-semibold">Compliance</p>
+                    <p class="text-slate-600 text-sm mt-2">ISO & GMP Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Global Reach Section -->
+    <section class="py-20 bg-gradient-to-b from-white to-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Title -->
+            <h2 class="text-4xl font-bold text-center mb-16">
+                Building Trust with <span class="text-brand-primary">GLOBAL COMPANIES</span>
+            </h2>
+            
+            <!-- Content Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <!-- Map Image -->
+                <div class="flex justify-center">
+                    <div class="rounded-lg overflow-hidden shadow-2xl">
+                        <img src="<?php echo ASSETS_URL; ?>/images/export_map.png" alt="Export Map" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+                
+                <!-- Worldwide Reach Content -->
+                <div>
+                    <h3 class="text-3xl font-bold text-slate-900 mb-6">Worldwide Reach</h3>
+                    <p class="text-slate-700 text-lg leading-relaxed">
+                        Our global presence extends across Asia, Europe, Africa, and the Americas. Through partnerships with leading pharmaceutical companies and distributors, we maintain a strong supply chain that ensures reliable delivery of high-quality APIs and pharmaceutical chemicals worldwide. Supported by full regulatory compliance, our network serves diverse markets while upholding the highest standards of quality and safety.
                     </p>
+                    
+                    <!-- Key Points -->
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mt-1">
+                                <span class="text-white text-sm font-bold">✓</span>
+                            </div>
+                            <p class="text-slate-700 text-lg"><strong>Global Distribution</strong> - Presence in 50+ countries</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mt-1">
+                                <span class="text-white text-sm font-bold">✓</span>
+                            </div>
+                            <p class="text-slate-700 text-lg"><strong>Regulatory Compliance</strong> - WHO-GMP certified</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mt-1">
+                                <span class="text-white text-sm font-bold">✓</span>
+                            </div>
+                            <p class="text-slate-700 text-lg"><strong>Reliable Supply Chain</strong> - Consistent quality delivery</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 h-6 w-6 bg-brand-primary rounded-full flex items-center justify-center mt-1">
+                                <span class="text-white text-sm font-bold">✓</span>
+                            </div>
+                            <p class="text-slate-700 text-lg"><strong>Strategic Partnerships</strong> - Leading distributors & companies</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-4xl font-bold text-slate-900 mb-6">Our Expert Team</h2>
-            <p class="text-slate-600 text-lg mb-12 max-w-3xl mx-auto">
-                Our team consists of experienced pharmaceutical professionals, quality assurance experts, manufacturing specialists, and research scientists with decades of combined expertise in the pharmaceutical industry.
-            </p>
-            <a href="<?php echo BASE_URL; ?>?page=careers" class="inline-block bg-brand-primary text-white px-8 py-4 rounded-lg font-bold hover:bg-brand-dark transition">
-                View Career Opportunities
-            </a>
+    <!-- Our Clients -->
+    <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-sm uppercase tracking-[0.3em] text-brand-primary font-semibold mb-3">Our Clients</p>
+                <h2 class="text-4xl font-bold text-slate-900">Trusted by Global Leaders</h2>
+                <p class="text-slate-600 mt-4 max-w-3xl mx-auto">We partner with innovative pharma and healthcare companies worldwide. Here are a few of the brands that trust our APIs, intermediates, and services.</p>
+            </div>
+
+            <?php 
+                $clientLogos = [
+                    'c1.jpeg','c2.jpeg','c3.jpeg','c4.jpeg','c5.jpeg','c6.jpeg','c7.jpeg','c8.jpeg','c9.jpeg','c10.jpeg',
+                    'c11.jpeg','c12.jpeg','c13.jpeg','c14.jpeg','c15.jpeg','c16.jpeg','c17.jpeg','c18.jpeg','c19.jpeg','c20.jpeg','c21.jpeg','c22.jpeg'
+                ];
+            ?>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <?php foreach ($clientLogos as $logo): ?>
+                <div class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-200 p-4 flex items-center justify-center h-28">
+                    <img src="<?php echo ASSETS_URL; ?>/images/client/<?php echo $logo; ?>" alt="Client logo" class="max-h-16 w-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-200">
+                </div>
+                <?php endforeach; ?>
+            </div>
         </div>
     </section>
 </main>

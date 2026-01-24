@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="<?php echo esc(getPageDescription(getCurrentPage())); ?>">
     <meta name="keywords" content="pharmaceutical, bulk drugs, API, manufacturing, quality">
-    <meta name="author" content="Karunesh Remedies">
+    <meta name="author" content="">
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph / Facebook -->
@@ -36,11 +36,18 @@
                 extend: {
                     colors: {
                         brand: {
-                            primary: '#1B94AB',
-                            light: '#E8F5F7',
-                            dark: '#0f5c6b',
-                            accent: '#F59E0B',
+                            primary: '#1B93AA',
+                            secondary: '#E7E640',
+                            accent: '#E7E640',
+                            light: '#F8FAFC',
+                            dark: '#0F172A',
+                            text: '#475569',
                         }
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'heading': ['Montserrat', 'Inter', 'sans-serif'],
+                        'accent': ['Playfair Display', 'Georgia', 'serif'],
                     },
                     animation: {
                         'fade-in': 'fadeIn 0.6s ease-out forwards',
@@ -67,10 +74,10 @@
     <link rel="preload" as="image" href="<?php echo ASSETS_URL; ?>/images/hero3.png">
     <link rel="preload" as="image" href="<?php echo ASSETS_URL; ?>/images/hero4.jpg">
     
-    <!-- Google Fonts - Inter -->
+    <!-- Google Fonts - Inter, Playfair Display (Mercury alternative), Montserrat (Gotham alternative) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     
     <!-- Tailwind CSS -->
     <link rel="stylesheet" href="<?php echo ASSETS_URL; ?>/css/tailwind.min.css">
@@ -86,8 +93,23 @@
     </script>
     
     <style>
+        /* Font Family Definitions - DK Pharmachem Style */
+        :root {
+            --font-body: 'Inter', system-ui, sans-serif;
+            --font-heading: 'Montserrat', 'Inter', sans-serif;
+            --font-accent: 'Playfair Display', Georgia, serif;
+        }
+        
         * {
-            font-family: 'Inter', system-ui, sans-serif;
+            font-family: var(--font-body);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+        }
+        
+        .font-accent, .font-serif {
+            font-family: var(--font-accent);
         }
         
         /* Custom Scrollbar */
@@ -138,6 +160,10 @@
         }
         @keyframes spin {
             to { transform: rotate(360deg); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
         }
         
         /* Custom animations */

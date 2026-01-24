@@ -18,7 +18,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 // Verify CSRF token
 if (!verifyCSRFToken($_POST['csrf_token'] ?? '')) {
     $_SESSION['error'] = 'Security verification failed. Please try again.';
-    redirect('?page=blog');
+    redirect('blog');
 }
 
 // Validate email
@@ -26,7 +26,7 @@ $email = sanitize($_POST['email'] ?? '');
 
 if (empty($email) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $_SESSION['error'] = 'Please enter a valid email address.';
-    redirect('?page=blog');
+    redirect('blog');
 }
 
 // TODO: Save email to database or email service
@@ -56,5 +56,5 @@ if ($mail_sent) {
     $_SESSION['error'] = 'Subscription failed. Please try again later.';
 }
 
-redirect('?page=blog');
+redirect('blog');
 ?>

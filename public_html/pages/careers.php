@@ -57,7 +57,7 @@
                     <p class="text-slate-600 mb-4">
                         We're seeking an experienced Quality Assurance Manager to oversee our quality control operations and ensure compliance with international standards.
                     </p>
-                    <a href="<?php echo BASE_URL; ?>?page=contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
+                    <a href="<?php echo BASE_URL; ?>/contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
                 </div>
                 
                 <!-- Position 2 -->
@@ -72,7 +72,7 @@
                     <p class="text-slate-600 mb-4">
                         Join our production team to manage manufacturing processes and optimize production efficiency with modern equipment and techniques.
                     </p>
-                    <a href="<?php echo BASE_URL; ?>?page=contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
+                    <a href="<?php echo BASE_URL; ?>/contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
                 </div>
                 
                 <!-- Position 3 -->
@@ -87,7 +87,7 @@
                     <p class="text-slate-600 mb-4">
                         Collaborate with our R&D team to develop and optimize pharmaceutical products using advanced chemical synthesis techniques.
                     </p>
-                    <a href="<?php echo BASE_URL; ?>?page=contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
+                    <a href="<?php echo BASE_URL; ?>/contact-us" class="text-blue-600 font-bold hover:text-blue-700">Apply Now →</a>
                 </div>
             </div>
         </div>
