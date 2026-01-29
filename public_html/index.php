@@ -27,11 +27,18 @@ $allowed_pages = [
     'careers',
     'contact-us',
     'blog',
+    'sitemap.xml',
 ];
 
 // Validate page
 if (!in_array($page, $allowed_pages)) {
     $page = 'home';
+}
+
+// Serve sitemap directly as raw XML (no layout wrappers)
+if ($page === 'sitemap.xml') {
+    include 'pages/sitemap.xml.php';
+    exit;
 }
 
 // Include header (contains HTML opening tags)

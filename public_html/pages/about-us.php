@@ -286,10 +286,10 @@
         </div>
     </section>
 
-    <!-- Our Clients -->
-    <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <!-- Our Clients - Auto Scrolling Carousel -->
+    <section class="py-20 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
+            <div class="text-center mb-16">
                 <p class="text-sm uppercase tracking-[0.3em] text-brand-primary font-semibold mb-3">Our Clients</p>
                 <h2 class="text-4xl font-bold text-slate-900">Trusted by Global Leaders</h2>
                 <p class="text-slate-600 mt-4 max-w-3xl mx-auto">We partner with innovative pharma and healthcare companies worldwide. Here are a few of the brands that trust our APIs, intermediates, and services.</p>
@@ -302,13 +302,47 @@
                 ];
             ?>
 
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
-                <?php foreach ($clientLogos as $logo): ?>
-                <div class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-200 p-4 flex items-center justify-center h-28">
-                    <img src="<?php echo ASSETS_URL; ?>/images/client/<?php echo $logo; ?>" alt="Client logo" class="max-h-16 w-auto object-contain opacity-80 hover:opacity-100 transition-opacity duration-200">
+            <!-- Auto-Scrolling Carousel Container -->
+            <div class="relative w-full overflow-hidden">
+                <!-- Gradient Overlays (Left & Right) -->
+                <div class="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
+                <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
+
+                <!-- Scrolling Track -->
+                <div class="flex gap-6 py-4" id="clientsCarousel">
+                    <?php 
+                        // Display logos twice for seamless looping
+                        $allLogos = array_merge($clientLogos, $clientLogos);
+                        foreach ($allLogos as $logo): 
+                    ?>
+                    <div class="flex-shrink-0 w-40 h-28 bg-white border border-slate-200 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-4 flex items-center justify-center hover:-translate-y-2 group cursor-pointer">
+                        <img src="<?php echo ASSETS_URL; ?>/images/client/<?php echo $logo; ?>" alt="Client logo" class="max-h-16 w-auto object-contain opacity-100 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <?php endforeach; ?>
                 </div>
-                <?php endforeach; ?>
             </div>
+
         </div>
     </section>
+
+    <!-- Carousel Animation Styles -->
+    <style>
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        #clientsCarousel {
+            animation: scroll-left 60s linear infinite;
+            width: fit-content;
+        }
+
+        #clientsCarousel:hover {
+            animation-play-state: paused;
+        }
+    </style>
 </main>

@@ -73,11 +73,17 @@ function sanitize($input) {
  * Get page title based on current page
  */
 function getPageTitle($page = 'home') {
+    if ($page === 'product' && !empty($_GET['slug'])) {
+        $productName = getProductNameFromSlug($_GET['slug']);
+        return $productName . ' - Products | Karunesh Remedies';
+    }
+
     $titles = [
         'home' => 'Karunesh Remedies - Premium Pharmaceutical Solutions',
         'about-us' => 'About Us - Karunesh Remedies',
         'services' => 'Our Services - Karunesh Remedies',
         'products' => 'Products - Karunesh Remedies',
+        'manufacturing' => 'Manufacturing - Karunesh Remedies',
         'quality-control' => 'Quality Control - Karunesh Remedies',
         'projects' => 'Projects - Karunesh Remedies',
         'careers' => 'Careers - Karunesh Remedies',
@@ -92,11 +98,17 @@ function getPageTitle($page = 'home') {
  * Get page description
  */
 function getPageDescription($page = 'home') {
+    if ($page === 'product' && !empty($_GET['slug'])) {
+        $productName = getProductNameFromSlug($_GET['slug']);
+        return 'Learn about ' . $productName . ' from Karunesh Remedies, including specifications, quality standards, and availability.';
+    }
+
     $descriptions = [
         'home' => 'Leading pharmaceutical solutions for global markets. Premium bulk drugs, APIs, and manufacturing excellence.',
         'about-us' => 'Discover Karunesh Remedies - A trusted pharmaceutical company with years of excellence and innovation.',
         'services' => 'Comprehensive pharmaceutical services including bulk drug production, API manufacturing, and quality assurance.',
         'products' => 'Explore our range of pharmaceutical products including bulk drugs, APIs, and intermediates.',
+        'manufacturing' => 'Our advanced manufacturing capabilities ensure consistent quality for APIs and intermediates.',
         'quality-control' => 'Our rigorous quality control standards ensure premium pharmaceutical products.',
         'projects' => 'View our successful pharmaceutical projects and case studies.',
         'careers' => 'Join our team of pharmaceutical professionals.',
@@ -112,6 +124,35 @@ function getPageDescription($page = 'home') {
  */
 function isPageActive($page) {
     return getCurrentPage() === $page ? 'active' : '';
+}
+
+/**
+ * Convert product slug to readable name
+ */
+function getProductNameFromSlug($slug) {
+    $sanitized = sanitize($slug);
+    $spaced = str_replace(['-', '_'], ' ', $sanitized);
+    $spaced = preg_replace('/\s+/', ' ', $spaced);
+    return ucwords(trim($spaced));
+}
+
+/**
+ * Build canonical URL for the current or given page, including product slugs
+ */
+function getCanonicalUrl($page = null) {
+    $page = $page ?? getCurrentPage();
+    $base = rtrim(BASE_URL, '/');
+
+    if ($page === 'home' || $page === '') {
+        return $base;
+    }
+
+    if ($page === 'product' && !empty($_GET['slug'])) {
+        $slug = sanitize($_GET['slug']);
+        return $base . '/product/' . rawurlencode($slug);
+    }
+
+    return $base . '/' . ltrim($page, '/');
 }
 
 /**

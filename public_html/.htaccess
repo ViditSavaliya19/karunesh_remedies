@@ -1,43 +1,22 @@
 <IfModule mod_rewrite.c>
-RewriteEngine On
-RewriteBase /kp/public_html/
-
-# Prevent directory slash redirect for page routing
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^products/?$ /kp/public_html/index.php?page=products [QSA,L]
-
-# Redirect old query parameter URLs to clean paths (301)
-RewriteCond %{THE_REQUEST} \s/+index\.php\?page=product&slug=([a-zA-Z0-9_-]+)\s
-RewriteRule ^ /kp/public_html/product/%1? [R=301,L]
-
-RewriteCond %{THE_REQUEST} \s/+index\.php\?page=([a-zA-Z0-9_-]+)\s
-RewriteRule ^ /kp/public_html/%1? [R=301,L]
-
-# Internal rewrite for product pages with slug: /product/slug → /index.php?page=product&slug=slug
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^product/([a-zA-Z0-9_-]+)/?$ /kp/public_html/index.php?page=product&slug=$1 [QSA,L]
-
-# For non-existent files/dirs, rewrite to index.php with page parameter
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^([a-zA-Z0-9_-]+)/?$ /kp/public_html/index.php?page=$1 [QSA,L]
-
-# Remove .php extension (for backward compatibility with direct .php requests)
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^([^\.]+)\.php$ $1 [R=301,L]
-
-# Redirect trailing slashes
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.+)/$ $1 [L,R=301]
-</IfModule>
-
-# Security headers
-<IfModule mod_headers.c>
-    Header set X-Content-Type-Options "nosniff"
-    Header set X-Frame-Options "SAMEORIGIN"
-    Header set X-XSS-Protection "1; mode=block"
+    RewriteEngine On
+    RewriteBase /kp/public_html/
+    
+    # Allow actual files and directories to pass through
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^.*$ - [L]
+    
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^.*$ - [L]
+    
+    # Sitemap - serve as-is
+    RewriteRule ^sitemap\.xml$ - [L]
+    
+    # Internal rewrite for product pages with slug
+    RewriteRule ^product/([a-zA-Z0-9_-]+)/?$ index.php?page=product&slug=$1 [QSA,L]
+    
+    # For non-existent files/dirs, rewrite to index.php
+    RewriteRule ^(.+)/?$ index.php?page=$1 [QSA,L]
 </IfModule>
 
 # Disable directory listing

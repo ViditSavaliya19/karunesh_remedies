@@ -13,20 +13,39 @@
     <meta name="author" content="">
     <meta name="robots" content="index, follow">
     
+    <?php $__page = getCurrentPage(); $__canonical = getCanonicalUrl($__page); ?>
+    <!-- Canonical -->
+    <link rel="canonical" href="<?php echo esc($__canonical); ?>">
+    
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="<?php echo BASE_URL; ?>">
-    <meta property="og:title" content="<?php echo esc(getPageTitle(getCurrentPage())); ?>">
-    <meta property="og:description" content="<?php echo esc(getPageDescription(getCurrentPage())); ?>">
+    <meta property="og:url" content="<?php echo esc($__canonical); ?>">
+    <meta property="og:title" content="<?php echo esc(getPageTitle($__page)); ?>">
+    <meta property="og:description" content="<?php echo esc(getPageDescription($__page)); ?>">
     <meta property="og:image" content="<?php echo ASSETS_URL; ?>/images/og-image.png">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="<?php echo esc(getPageTitle(getCurrentPage())); ?>">
-    <meta property="twitter:description" content="<?php echo esc(getPageDescription(getCurrentPage())); ?>">
+    <meta property="twitter:title" content="<?php echo esc(getPageTitle($__page)); ?>">
+    <meta property="twitter:description" content="<?php echo esc(getPageDescription($__page)); ?>">
+    <meta property="twitter:image" content="<?php echo ASSETS_URL; ?>/images/og-image.png">
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="<?php echo ASSETS_URL; ?>/images/favicon.png">
+
+    <!-- JSON-LD Organization Schema -->
+    <?php if (isset($organizationSchema)) : ?>
+    <script type="application/ld+json">
+    <?php echo json_encode($organizationSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?>
+    </script>
+    <?php endif; ?>
+    
+    <!-- JSON-LD Breadcrumbs Schema -->
+    <?php if (isset($breadcrumbsSchema)) : ?>
+    <script type="application/ld+json">
+    <?php echo json_encode($breadcrumbsSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?>
+    </script>
+    <?php endif; ?>
     
     <!-- Tailwind CSS with Custom Configuration -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -86,11 +105,6 @@
     <link rel="stylesheet" href="<?php echo ASSETS_URL; ?>/css/carousel.css">
     
     <title><?php echo esc(getPageTitle(getCurrentPage())); ?></title>
-    
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    <?php echo json_encode($organizationSchema); ?>
-    </script>
     
     <style>
         /* Font Family Definitions - DK Pharmachem Style */
