@@ -154,12 +154,12 @@
                 <h2 class="text-4xl font-bold text-slate-900 mb-2">Quality Excellence</h2>
                 <p class="text-slate-700 mb-8">Our team excels in implementing and maintaining rigorous QMS knowledge that drive</p>
                 
-                <div class="overflow-hidden bg-white border-2" style="border-color: #D4A574;">
+                <div class="overflow-hidden bg-white border-2" style="border-color: #E7E640;">
                     <div class="grid grid-cols-1 md:grid-cols-3">
                         <!-- QC Column -->
-                        <div class="md:border-r border-[#D4A574]">
-                            <div class="px-6 py-4" style="background-color:#D4A574;">
-                                <h4 class="text-center font-bold text-lg" style="color:#0F6B79;">QC</h4>
+                        <div class="md:border-r" style="border-color: #E7E640;">
+                            <div class="px-6 py-4" style="background-color:#E7E640;">
+                                <h4 class="text-center font-bold text-lg text-brand-primary">QC</h4>
                             </div>
                             <div class="p-6 space-y-4 min-h-96">
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>21CFR Part 11 compliant</p>
@@ -169,9 +169,9 @@
                             </div>
                         </div>
                         <!-- ADL Column -->
-                        <div class="md:border-r border-[#D4A574]">
-                            <div class="px-6 py-4" style="background-color:#D4A574;">
-                                <h4 class="text-center font-bold text-lg" style="color:#0F6B79;">ADL</h4>
+                        <div class="md:border-r" style="border-color: #E7E640;">
+                            <div class="px-6 py-4" style="background-color:#E7E640;">
+                                <h4 class="text-center font-bold text-lg text-brand-primary">ADL</h4>
                             </div>
                             <div class="p-6 space-y-4 min-h-96">
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>In-house Analytical Method Validation for APIs & Intermediates</p>
@@ -179,13 +179,14 @@
                         </div>
                         <!-- RA & QA Column -->
                         <div>
-                            <div class="px-6 py-4" style="background-color:#D4A574;">
-                                <h4 class="text-center font-bold text-lg" style="color:#0F6B79;">RA & QA</h4>
+                            <div class="px-6 py-4" style="background-color:#E7E640;">
+                                <h4 class="text-center font-bold text-lg text-brand-primary">RA & QA</h4>
                             </div>
                             <div class="p-6 space-y-4 min-h-96">
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>Robust Regulatory and QA department ensures stringent quality control</p>
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>APIs are manufactured as per ICH Q7A guidelines / GMP norms</p>
-                                <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>ISO 9001-2008 certifi ed</p>
+                                <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>ISO 9001-2015 certified</p>
+                                <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>ISO 14001-2015 certified</p>
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>Written confirmation certificates</p>
                                 <p class="text-black text-sm leading-relaxed"><span class="font-bold mr-3">✦</span>WHO GMP certified</p>
                             </div>
@@ -196,27 +197,54 @@
         </div>
     </section>
 
-    <!-- Documentation CTA -->
+    <!-- QA & QC Department Gallery -->
     <section class="py-16 bg-slate-50">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-4xl font-bold text-slate-900 mb-4">Complete Documentation</h2>
-            <p class="text-slate-600 mb-8">Every product ships with CoA, MSDS, Quality Certificates and stability data.</p>
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
-                <div class="bg-white rounded-xl border border-slate-200 p-4">
-                    <div class="text-[#1B93AA] font-bold">CoA</div>
-                    <div class="text-slate-600 text-sm">Batch-wise analysis results</div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-slate-900 mb-8 text-center">Our QA & QC Department</h2>
+            <p class="text-slate-600 text-center mb-12 text-lg max-w-2xl mx-auto">State-of-the-art facilities and equipment for quality assurance and control</p>
+            
+            <!-- Photo Gallery Grid - Masonry Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 auto-rows-[280px]">
+                <!-- Photo 1 - Large -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 bg-white md:col-span-2 md:row-span-2">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="<?php echo ASSETS_URL; ?>/images/qa/QC-01.jpeg" alt="Advanced Laboratory Setup" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Blue Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-600/80 via-blue-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-6">
+                        <div class="text-center">
+                            <h3 class="text-white font-bold text-xl">Advanced Laboratory</h3>
+                            <p class="text-blue-100 text-sm mt-2">State-of-the-art testing equipment</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-white rounded-xl border border-slate-200 p-4">
-                    <div class="text-[#1B93AA] font-bold">MSDS</div>
-                    <div class="text-slate-600 text-sm">Safety data sheets</div>
+                
+                <!-- Photo 2 - Medium -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 bg-white md:col-span-2">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="<?php echo ASSETS_URL; ?>/images/qa/QC-02.jpeg" alt="QC Testing Process" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Blue Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-600/80 via-blue-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-6">
+                        <div class="text-center">
+                            <h3 class="text-white font-bold text-lg">Quality Testing</h3>
+                            <p class="text-blue-100 text-sm mt-2">Precision analytical methods</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-white rounded-xl border border-slate-200 p-4">
-                    <div class="text-[#1B93AA] font-bold">Certificates</div>
-                    <div class="text-slate-600 text-sm">WHO-GMP / ISO</div>
-                </div>
-                <div class="bg-white rounded-xl border border-slate-200 p-4">
-                    <div class="text-[#1B93AA] font-bold">Stability</div>
-                    <div class="text-slate-600 text-sm">Long/short-term data</div>
+                
+                <!-- Photo 3 - Medium -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 bg-white md:col-span-2">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="<?php echo ASSETS_URL; ?>/images/qa/QC-03.jpeg" alt="Cleanroom Operations" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <!-- Blue Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-600/80 via-blue-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-6">
+                        <div class="text-center">
+                            <h3 class="text-white font-bold text-lg">Cleanroom Standards</h3>
+                            <p class="text-blue-100 text-sm mt-2">ISO certified controlled environment</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>

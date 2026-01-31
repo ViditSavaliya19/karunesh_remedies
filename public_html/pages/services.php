@@ -43,10 +43,10 @@
                     </p>
                 </a>
                 
-                <!-- Intermediates -->
+                <!-- API Intermediates -->
                 <a href="#intermediates-section" class="bg-white rounded-2xl p-8 border-2 border-slate-300 hover:shadow-xl transition-shadow duration-300 text-center text-decoration-none block" style="width: 300px;">
-                    <div class="mb-6 flex justify-center"><img src="<?php echo ASSETS_URL; ?>/images/icons/INTERMEDIATES.webp" alt="Intermediates" class="h-16 w-16" style="filter: drop-shadow(0 0 0 #1B93AA) brightness(0) saturate(100%) invert(45%) sepia(74%) saturate(385%) hue-rotate(151deg);"></div>
-                    <h3 class="text-2xl font-bold text-brand-primary mb-2">Intermediates</h3>
+                    <div class="mb-6 flex justify-center"><img src="<?php echo ASSETS_URL; ?>/images/icons/INTERMEDIATES.webp" alt="API Intermediates" class="h-16 w-16" style="filter: drop-shadow(0 0 0 #1B93AA) brightness(0) saturate(100%) invert(45%) sepia(74%) saturate(385%) hue-rotate(151deg);"></div>
+                    <h3 class="text-2xl font-bold text-brand-primary mb-2">API Intermediates</h3>
                     <p class="text-brand-primary font-semibold mb-4 text-sm">Chemical Intermediates</p>
                     <p class="text-black mb-6 leading-relaxed text-sm">
                         High-purity intermediates for pharmaceutical synthesis and manufacturing processes
@@ -134,10 +134,10 @@
         </div>
     </section>
     
-    <!-- Intermediates Manufacturing Details -->
+    <!-- API Intermediates Manufacturing Details -->
     <section id="intermediates-section" class="py-16 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-slate-900 mb-6">Chemical Intermediates Manufacturing</h2>
+            <h2 class="text-4xl font-bold text-slate-900 mb-6">API Intermediates Manufacturing</h2>
             <p class="text-black text-lg mb-12 max-w-3xl">
                 Our intermediate manufacturing services support the pharmaceutical supply chain with high-purity, consistently quality chemical intermediates.
             </p>

@@ -117,18 +117,13 @@
                 </div>
                 <!-- Right Content -->
                 <div>
-                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Speciality APIs Intermediates</h2>
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">APIs Intermediates</h2>
                     <p class="text-slate-700 text-lg leading-relaxed mb-6">
                         Advanced chemical intermediates and specialty compounds designed for pharmaceutical synthesis and research applications. Our portfolio includes complex organic molecules with precise specifications, supporting innovation in drug development and manufacturing processes worldwide.
                     </p>
                     <p class="text-slate-700 text-lg leading-relaxed mb-6">
                         We have created dedicated facilities for specific reactions like Nitration, Oxidation, Sulfonation and Chloro-Sulfonation. Our key to success is in synthesis of Backward and Forward integration with process optimization and improvisation.
                     </p>
-                    <div class="bg-brand-primary/10 border-l-4 border-brand-primary p-6 rounded">
-                        <p class="text-slate-900 font-semibold">
-                            Leading global provider of APIs and intermediates like Sulphonyl Chlorides, Amides, Acids and its derivatives.
-                        </p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -344,7 +339,7 @@
                         <div>
                             <h3 class="text-2xl font-bold text-slate-900 mb-4">Exclusive Supplier</h3>
                             <p class="text-slate-700 mb-4">
-                                We are the exclusive supplier to leading global pharmaceutical companies including Teva, Sanofi, Bayer & Lonza with client relationships spanning 15–20 years.
+                                We are the exclusive supplier to leading global pharmaceutical companies including Cipla, Sun Pharma and World Medicare with client relationships spanning 10-15 years.
                             </p>
                             <ul class="space-y-2 text-slate-600 text-sm">
                                 <li>✓ Long-term partnerships</li>
@@ -368,9 +363,8 @@
                             <ul class="space-y-2 text-slate-600 text-sm">
                                 <li>✓ WHO-GMP Certified</li>
                                 <li>✓ ISO 9001 Certified</li>
-                                <li>✓ PMDA Approved</li>
-                                <li>✓ European Compliant</li>
-                            </ul>
+                                <li>✓ ISO 14001 Certified</li>
+                             </ul>
                         </div>
                     </div>
                 </div>

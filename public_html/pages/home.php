@@ -13,7 +13,7 @@
             <!-- Slide 1 -->
             <div class="carousel-slide absolute w-full h-full opacity-100 carousel-image-wrapper" 
                  data-title="Premium Pharmaceutical Solutions" 
-                 data-description="Leading manufacturer of bulk drugs, APIs, and pharmaceutical intermediates with 17+ years of excellence">
+                 data-description="Leading Manufacturer of Active Pharmaceuticals Ingredients and API intermediates with 17+ years of excellence">
                 <img src="<?php echo ASSETS_URL; ?>/images/hero1.jpg" alt="Pharmaceutical Excellence" class="w-full h-full object-cover ken-burns-image">
                 <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
             </div>
@@ -21,7 +21,7 @@
             <!-- Slide 2 -->
             <div class="carousel-slide absolute w-full h-full opacity-0 carousel-image-wrapper" 
                  data-title="Worldwide Pharmaceutical Exports" 
-                 data-description="Trusted export partner delivering quality APIs and bulk drugs to 40+ countries across 5 continents">
+                 data-description="Trusted export partner delivering quality APIs and API intermediates to 40+ countries across 5 continents">
                 <img src="<?php echo ASSETS_URL; ?>/images/hero2.png" alt="Manufacturing Facility" class="w-full h-full object-cover ken-burns-image">
                 <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
             </div>
@@ -209,7 +209,7 @@
                     </h2>
                     
                     <p class="text-slate-600 text-lg leading-relaxed mb-6">
-                        Karunesh Remedies is working from 2007 and is well known cGMP authorized Active Pharmaceutical Ingredients and Pharmaceutical Exporting and Manufacturing Division. The company is operating from the Indian chemical hub, which is GIDC Panoli, Ankleshwar, Gujarat.
+                        Karunesh Remedies is working from 2007 and is well known WHO cGMP authorized Active Pharmaceutical Ingredients and Pharmaceutical Exporting and Manufacturing Division. The company is operating from the Indian chemical hub, which is GIDC Panoli, Ankleshwar, Gujarat.
                     </p>
                     
                     <p class="text-slate-700 font-medium mb-6">We are undertaking following services:</p>
@@ -411,7 +411,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-brand-primary transition-colors">GMP & ISO Certified</h3>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-brand-primary transition-colors">WHO cGMP Certified</h3>
                     <p class="text-slate-600 leading-relaxed">ISO 9001, WHO-GMP certified manufacturing facilities ensuring highest quality standards and regulatory compliance globally.</p>
                 </div>
                 
@@ -502,17 +502,6 @@
                                 </svg>
                             </span>
                             <div>
-                                <h4 class="font-bold text-slate-900 text-lg">Advanced Technology</h4>
-                                <p class="text-slate-600">Modern equipment and automation systems</p>
-                            </div>
-                        </li>
-                        <li class="flex gap-4 group" data-aos="fade-up" data-aos-delay="300">
-                            <span class="flex-shrink-0 w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center group-hover:bg-brand-primary group-hover:scale-110 transition-all duration-300">
-                                <svg class="w-6 h-6 text-brand-primary group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                                </svg>
-                            </span>
-                            <div>
                                 <h4 class="font-bold text-slate-900 text-lg">Quality Assurance</h4>
                                 <p class="text-slate-600">Rigorous testing and quality control protocols</p>
                             </div>
@@ -590,7 +579,7 @@
                                 </svg>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-slate-900">WHO-GMP</div>
+                                <div class="text-2xl font-bold text-slate-900">WHO cGMP</div>
                                 <div class="text-slate-500">Certified</div>
                             </div>
                         </div>

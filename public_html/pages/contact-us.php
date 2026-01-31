@@ -39,14 +39,13 @@
                         </div>
                     </div>
                     
-                    <div class="space-y-4">
+                    <div class="space-y-2">
+                        <p class="font-semibold text-slate-900 mb-3">For APIs and API Intermediates:</p>
                         <div>
-                            <p class="font-semibold text-slate-900 mb-2">For API:</p>
-                            <a href="mailto:info@karuneshremedies.com" class="text-brand-primary hover:text-brand-dark transition">info@karuneshremedies.com</a>
+                            <a href="mailto:info@karuneshremedies.com" class="text-brand-primary hover:text-brand-dark transition block">info@karuneshremedies.com</a>
                         </div>
                         <div>
-                            <p class="font-semibold text-slate-900 mb-2">For Intermediates & Speciality Fine Chemicals:</p>
-                            <a href="mailto:kremedies@gmail.com" class="text-brand-primary hover:text-brand-dark transition">kremedies@gmail.com</a>
+                            <a href="mailto:kremedies@gmail.com" class="text-brand-primary hover:text-brand-dark transition block">kremedies@gmail.com</a>
                         </div>
                     </div>
                 </div>
@@ -61,14 +60,13 @@
                         </div>
                     </div>
                     
-                    <div class="space-y-4">
+                    <div class="space-y-2">
+                        <p class="font-semibold text-slate-900 mb-3">For APIs and API Intermediates:</p>
                         <div>
-                            <p class="font-semibold text-slate-900 mb-2">For API:</p>
-                            <a href="mailto:info@karuneshremedies.com" class="text-brand-primary hover:text-brand-dark transition">info@karuneshremedies.com</a>
+                            <a href="mailto:info@karuneshremedies.com" class="text-brand-primary hover:text-brand-dark transition block">info@karuneshremedies.com</a>
                         </div>
                         <div>
-                            <p class="font-semibold text-slate-900 mb-2">For Intermediates & Speciality Fine Chemicals:</p>
-                            <a href="mailto:kremedies@gmail.com" class="text-brand-primary hover:text-brand-dark transition">kremedies@gmail.com</a>
+                            <a href="mailto:kremedies@gmail.com" class="text-brand-primary hover:text-brand-dark transition block">kremedies@gmail.com</a>
                         </div>
                     </div>
                 </div>
@@ -155,22 +153,19 @@
                     
                     <div class="space-y-6">
                         <div class="bg-white rounded-lg p-5">
-                            <h4 class="font-bold text-slate-900 mb-3">Mr. Pankaj B. Mangroliya</h4>
+                            <h4 class="font-bold text-slate-900 mb-3">Marketing department</h4>
                             <div class="space-y-2">
                                 <div class="flex items-center gap-2">
                                     <svg class="w-4 h-4 text-brand-primary" fill="currentColor" viewBox="0 0 24 24">
                                         <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
                                     </svg>
-                                    <a href="tel:+919825425370" class="text-brand-primary hover:text-brand-dark transition text-sm">+91 98254 25370</a>
+                                    <a href="tel:+919099882662" class="text-brand-primary hover:text-brand-dark transition text-sm">+91 9099882662</a>
                                 </div>
-                                <div>
-                                    <h4 class="font-bold text-slate-900 mb-3">Marketing department</h4>
-                                    <div class="flex items-center gap-2">
-                                        <svg class="w-4 h-4 text-brand-primary" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
-                                        </svg>
-                                        <a href="tel:+919099882662" class="text-brand-primary hover:text-brand-dark transition text-sm">+91 9099882662</a>
-                                    </div>
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-brand-primary" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
+                                    </svg>
+                                    <a href="tel:+917574847443" class="text-brand-primary hover:text-brand-dark transition text-sm">+91 7574-847443</a>
                                 </div>
                             </div>
                         </div>

@@ -11,7 +11,7 @@
     <div class="bg-[#E7E640] rounded-3xl px-8 md:px-12 py-8 md:py-10 transform translate-y-1/2">
         <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <h3 class="text-xl md:text-2xl lg:text-[28px] font-bold text-[#0F172A] leading-snug">
-                Deals begin with Handshakes, not<br class="hidden md:block"> Signatures.
+                Business Starts with Integrity, not<br class="hidden md:block"> Ink.
             </h3>
             <div class="flex items-center gap-4">
                 <div class="w-14 h-14 rounded-full bg-transparent border-2 border-[#1B93AA] flex items-center justify-center flex-shrink-0">
@@ -42,7 +42,7 @@
                 <div class="mt-8">
                     <p class="text-white/80 text-sm mb-3">Follow us on:</p>
                     <div class="flex gap-3">
-                        <a href="#" class="w-10 h-10 bg-[#E7E640] rounded-full flex items-center justify-center hover:bg-[#d4d339] transition-colors group">
+                        <a href="https://in.linkedin.com/in/karunesh-remedies-93b2351b5" class="w-10 h-10 bg-[#E7E640] rounded-full flex items-center justify-center hover:bg-[#d4d339] transition-colors group" target="_blank" rel="noopener noreferrer">
                             <svg class="w-5 h-5 text-[#1B93AA]" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                             </svg>
@@ -111,21 +111,20 @@
                 </h4>
                 <div class="space-y-4">
                     <div>
-                        <h5 class="text-white font-semibold text-sm mb-2">Mr. Pankaj B. Mangroliya</h5>
-                        <div class="space-y-1 text-white/80 text-sm">
-                            <div class="flex items-center gap-2">
-                                <svg class="w-3.5 h-3.5 text-[#E7E640]" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
-                                </svg>
-                                <a href="tel:+919825425370" class="hover:text-[#E7E640] transition-colors">+91 98254 25370</a>
-                            </div>
-                            <div>
-                                <h5 class="text-white font-semibold text-sm mb-2">Marketing department</h5>
+                        <div>
+                            <h5 class="text-white font-semibold text-sm mb-2">Marketing department</h5>
+                            <div class="space-y-1">
                                 <div class="flex items-center gap-2">
                                     <svg class="w-3.5 h-3.5 text-[#E7E640]" fill="currentColor" viewBox="0 0 24 24">
                                         <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
                                     </svg>
                                     <a href="tel:+919099882662" class="hover:text-[#E7E640] transition-colors">+91 9099882662</a>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-3.5 h-3.5 text-[#E7E640]" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M17.92 7.02C17.45 6.18 16.51 5.6 15.5 5.6c-.41 0-.82.1-1.2.29L9.79 8.5c-.15.15-.35.22-.57.22-.4 0-.76-.16-.99-.43l-.29-.29c-.19-.19-.5-.19-.69 0l-2.2 2.2c-.19.19-.19.5 0 .69l.29.29c.27.27.43.63.43.99 0 .22-.07.42-.22.57l-2.88 4.51c-.19.38-.29.79-.29 1.2 0 1.01.58 1.95 1.42 2.42.49.28 1.04.42 1.6.42 1.13 0 2.2-.44 3-1.25l2.2-2.2c.19-.19.19-.5 0-.69l-.29-.29c-.27-.27-.43-.63-.43-.99 0-.22.07-.42.22-.57l4.51 2.88c.38.19.79.29 1.2.29 1.01 0 1.95-.58 2.42-1.42.28-.49.42-1.04.42-1.6 0-1.13-.44-2.2-1.25-3"/>
+                                    </svg>
+                                    <a href="tel:+917574847443" class="hover:text-[#E7E640] transition-colors">+91 7574-847443</a>
                                 </div>
                             </div>
                         </div>

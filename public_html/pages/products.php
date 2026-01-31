@@ -44,8 +44,8 @@
                 
                 <!-- Category 2: Intermediates -->
                 <a href="#intermediates-section" class="bg-white rounded-2xl p-8 border-2 border-slate-300 hover:shadow-xl transition-shadow duration-300 text-center text-decoration-none block" style="width: 300px;">
-                    <div class="mb-6 flex justify-center"><img src="<?php echo ASSETS_URL; ?>/images/icons/INTERMEDIATES.webp" alt="Intermediates" class="h-16 w-16" style="filter: drop-shadow(0 0 0 #1B93AA) brightness(0) saturate(100%) invert(45%) sepia(74%) saturate(385%) hue-rotate(151deg);"></div>
-                    <h3 class="text-2xl font-bold text-brand-primary mb-2">Intermediates</h3>
+                    <div class="mb-6 flex justify-center"><img src="<?php echo ASSETS_URL; ?>/images/icons/INTERMEDIATES.webp" alt="API Intermediates" class="h-16 w-16" style="filter: drop-shadow(0 0 0 #1B93AA) brightness(0) saturate(100%) invert(45%) sepia(74%) saturate(385%) hue-rotate(151deg);"></div>
+                    <h3 class="text-2xl font-bold text-brand-primary mb-2">API Intermediates</h3>
                     <p class="text-brand-primary font-semibold mb-4 text-sm">Chemical Intermediates</p>
                     <p class="text-black mb-6 leading-relaxed text-sm">
                         High-purity intermediates for pharmaceutical synthesis and manufacturing
@@ -130,7 +130,7 @@
                                         Antihistaminic
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Levocetirizine Hydrochloride -->
@@ -145,7 +145,7 @@
                                         Antihistaminic
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Bupropion Hydrochloride -->
@@ -160,7 +160,7 @@
                                         Anti-depressant
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Ticagrelor -->
@@ -175,7 +175,7 @@
                                         Anti-platelet
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Chlorpheniramine Maleate -->
@@ -190,7 +190,7 @@
                                         Antihistaminic
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">Not Available</td>
                             </tr>
                             
                             <!-- Doxofylline -->
@@ -205,7 +205,7 @@
                                         Bronchodilator
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Allopurinol -->
@@ -220,7 +220,7 @@
                                         Uricosuric agent
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Cilostazol -->
@@ -235,7 +235,7 @@
                                         Intermittent claudication
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Clopidogrel Bisulphate -->
@@ -250,7 +250,7 @@
                                         Antithrombotic
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Clotrimazole -->
@@ -265,7 +265,7 @@
                                         Antifungal
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Quetiapine Fumarate -->
@@ -280,7 +280,7 @@
                                         Antipsychotic
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">DMF available</td>
                             </tr>
                             
                             <!-- Benfotiamine -->
@@ -295,7 +295,7 @@
                                         Antioxidant
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">Not Available</td>
                             </tr>
                             
                             <!-- Etoricoxib -->
@@ -310,7 +310,7 @@
                                         Anti-inflammatory
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-slate-700">WHO-GMP</td>
+                                <td class="px-6 py-4 text-slate-700">Not Available</td>
                             </tr>
                         </tbody>
                     </table>
@@ -321,10 +321,10 @@
         </div>
     </section>
     
-    <!-- Intermediates Section -->
+    <!-- API Intermediates Section -->
     <section id="intermediates-section" class="py-16 bg-gradient-to-b from-slate-50 to-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-slate-900 mb-4">Intermediates</h2>
+            <h2 class="text-4xl font-bold text-slate-900 mb-4">API Intermediates</h2>
             <p class="text-black text-lg mb-8">High-purity intermediates for pharmaceutical synthesis and manufacturing</p>
             
             <!-- Search Container -->
