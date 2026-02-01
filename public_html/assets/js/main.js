@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initCarousel();
     initServicesCarousel();
     initManufacturingCarousel();
+    initApisCarousel();
     initNavScroll();
     initCounterAnimation();
     initSmoothScroll();
@@ -703,4 +704,105 @@ function initManufacturingCarousel() {
     updateSlide();
     startAutoplay();
     console.log('✓ Manufacturing carousel ready with sliding animation!');
+}
+
+// APIs Intermediates Carousel
+function initApisCarousel() {
+    const wrapper = document.querySelector('.apis-carousel-wrapper');
+    const slides = document.querySelectorAll('.apis-carousel-slide');
+    const prevBtn = document.querySelector('.apis-carousel-prev');
+    const nextBtn = document.querySelector('.apis-carousel-next');
+    
+    if (!slides || slides.length === 0 || !wrapper) {
+        return;
+    }
+    
+    console.log('✓ APIs carousel initialized with ' + slides.length + ' slides');
+    
+    let currentSlide = 0;
+    let autoplayInterval = null;
+    let isAnimating = false;
+    
+    // Update slide display with sliding animation
+    function updateSlide() {
+        if (isAnimating) return;
+        
+        isAnimating = true;
+        const offset = currentSlide * -100;
+        wrapper.style.transform = `translateX(${offset}%)`;
+        
+        setTimeout(() => {
+            isAnimating = false;
+        }, 700); // Match the transition duration
+    }
+    
+    // Go to next slide
+    function nextSlide() {
+        if (isAnimating) return;
+        currentSlide = (currentSlide + 1) % slides.length;
+        updateSlide();
+        resetAutoplay();
+    }
+    
+    // Go to previous slide
+    function prevSlide() {
+        if (isAnimating) return;
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        updateSlide();
+        resetAutoplay();
+    }
+    
+    // Start autoplay
+    function startAutoplay() {
+        if (autoplayInterval) clearInterval(autoplayInterval);
+        autoplayInterval = setInterval(() => {
+            nextSlide();
+        }, 4500); // 4.5 seconds for APIs carousel
+    }
+    
+    // Reset autoplay timer
+    function resetAutoplay() {
+        if (autoplayInterval) clearInterval(autoplayInterval);
+        startAutoplay();
+    }
+    
+    // Stop autoplay
+    function stopAutoplay() {
+        if (autoplayInterval) {
+            clearInterval(autoplayInterval);
+            autoplayInterval = null;
+        }
+    }
+    
+    // Add event listeners to navigation buttons
+    if (nextBtn) {
+        nextBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            nextSlide();
+        });
+    }
+    
+    if (prevBtn) {
+        prevBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            prevSlide();
+        });
+    }
+    
+    // Pause on hover
+    const carouselContainer = wrapper.parentElement;
+    if (carouselContainer) {
+        carouselContainer.addEventListener('mouseenter', () => {
+            stopAutoplay();
+        });
+        
+        carouselContainer.addEventListener('mouseleave', () => {
+            startAutoplay();
+        });
+    }
+    
+    // Initialize
+    updateSlide();
+    startAutoplay();
+    console.log('✓ APIs carousel ready with sliding animation!');
 }

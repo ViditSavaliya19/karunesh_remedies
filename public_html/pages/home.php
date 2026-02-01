@@ -351,7 +351,7 @@
                 <a href="<?php echo BASE_URL; ?>/products" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer block" data-aos="fade-right">
                     <!-- Image -->
                     <div class="relative h-64 overflow-hidden">
-                        <img src="<?php echo ASSETS_URL; ?>/images/services/01.jpg" alt="Active Pharmaceutical Ingredients" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="<?php echo ASSETS_URL; ?>/images/services/API_PHOTO.jpeg" alt="Active Pharmaceutical Ingredients" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#1B93AA]/60 to-transparent"></div>
                     </div>
                     <!-- Content -->
@@ -373,7 +373,7 @@
                 <a href="<?php echo BASE_URL; ?>/products" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer block" data-aos="fade-left">
                     <!-- Image -->
                     <div class="relative h-64 overflow-hidden">
-                        <img src="<?php echo ASSETS_URL; ?>/images/services/02.jpg" alt="API Intermediates" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="<?php echo ASSETS_URL; ?>/images/services/INTERMEDIATE_PHOTO.jpeg" alt="API Intermediates" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#1B93AA]/60 to-transparent"></div>
                     </div>
                     <!-- Content -->

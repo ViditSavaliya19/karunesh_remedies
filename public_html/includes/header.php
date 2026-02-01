@@ -156,6 +156,7 @@
             background: linear-gradient(135deg, #1B94AB 0%, #0f5c6b 100%);
             z-index: 9999;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
             transition: opacity 0.5s ease, visibility 0.5s ease;
@@ -163,6 +164,46 @@
         .page-loader.hidden {
             opacity: 0;
             visibility: hidden;
+        }
+        .loader-logo {
+            max-width: 120px;
+            max-height: 120px;
+            width: auto;
+            height: auto;
+            margin-bottom: 20px;
+            animation: logoGlow 2s ease-in-out infinite;
+            filter: drop-shadow(0 8px 16px rgba(0,0,0,0.3));
+        }
+        .loader-text {
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: center;
+            animation: fadeInUp 1s ease-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+            animation-delay: 0.5s;
+        }
+        .loading-dots {
+            display: inline-block;
+            animation: dots 1.4s infinite;
+        }
+        @keyframes logoGlow {
+            0%, 100% { 
+                transform: translateY(0) scale(1);
+                opacity: 0.8;
+                filter: drop-shadow(0 8px 16px rgba(0,0,0,0.3)) brightness(1);
+            }
+            50% { 
+                transform: translateY(-15px) scale(1.1);
+                opacity: 1;
+                filter: drop-shadow(0 12px 24px rgba(0,0,0,0.4)) brightness(1.2);
+            }
+        }
+        @keyframes dots {
+            0%, 20% { content: '.'; }
+            40% { content: '..'; }
+            60%, 100% { content: '...'; }
         }
         .loader-spinner {
             width: 50px;
@@ -287,7 +328,10 @@
 <body class="bg-slate-50 text-slate-700 overflow-x-hidden">
     <!-- Page Loader -->
     <div class="page-loader" id="page-loader">
-        <div class="loader-spinner"></div>
+        <img src="<?php echo ASSETS_URL; ?>/images/favicon.png" alt="Loading..." class="loader-logo">
+        <div class="loader-text">
+            Loading<span class="loading-dots">...</span>
+        </div>
     </div>
     
     <!-- Skip to main content -->

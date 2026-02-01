@@ -109,10 +109,45 @@
     <section class="py-16 bg-gradient-to-b from-slate-50 to-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <!-- Left Image -->
+                <!-- Left Image Carousel -->
                 <div class="flex justify-center">
-                    <div class="overflow-hidden rounded-lg">
-                        <img src="<?php echo ASSETS_URL; ?>/images/api_krunesh.jpg" alt="Specialty APIs Intermediates" class="w-full h-auto object-cover rounded-md">
+                    <div class="relative w-full">
+                        <div class="relative bg-white rounded-lg p-2 overflow-hidden">
+                            <!-- Carousel Container -->
+                            <div class="relative w-full h-96 bg-slate-100 rounded-md overflow-hidden">
+                                <!-- Slides Wrapper -->
+                                <div class="apis-carousel-wrapper flex transition-transform duration-700 ease-in-out" style="transform: translateX(0%);">
+                                    <!-- Slide 1 -->
+                                    <div class="apis-carousel-slide min-w-full h-96">
+                                        <img src="<?php echo ASSETS_URL; ?>/images/services/API_PHOTO.jpeg" alt="APIs Intermediates - Slide 1" class="w-full h-full object-cover">
+                                    </div>
+                                    
+                                    <!-- Slide 2 -->
+                                    <div class="apis-carousel-slide min-w-full h-96">
+                                        <img src="<?php echo ASSETS_URL; ?>/images/services/02.jpg" alt="APIs Intermediates - Slide 2" class="w-full h-full object-cover">
+                                    </div>
+                                    
+                                    <!-- Slide 3 -->
+                                    <div class="apis-carousel-slide min-w-full h-96">
+                                        <img src="<?php echo ASSETS_URL; ?>/images/services/01.jpg" alt="APIs Intermediates - Slide 3" class="w-full h-full object-cover">
+                                    </div>
+                                </div>
+                                
+                                <!-- Previous Button -->
+                                <button class="apis-carousel-prev absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full transition-all duration-300 hover:scale-110 backdrop-blur-md border border-white/30">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                                    </svg>
+                                </button>
+                                
+                                <!-- Next Button -->
+                                <button class="apis-carousel-next absolute right-4 top-1/2 transform -translate-y-1/2 z-20 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full transition-all duration-300 hover:scale-110 backdrop-blur-md border border-white/30">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <!-- Right Content -->
